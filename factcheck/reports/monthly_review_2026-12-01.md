@@ -1,5 +1,13 @@
 # Monthly Calendar Review - 2026-12-01
 
+## Final Public Verification
+
+- Earnings refresh succeeded with zero collection errors: https://github.com/kazu0106g-ctrl/macropulse-events/actions/runs/46645728033
+- Official-source factcheck succeeded: https://github.com/kazu0106g-ctrl/macropulse-events/actions/runs/46646079019
+- All 536 configured symbols were refreshed on December 1. Confirmed: 58; review required: 478; missing dates: 0; past dates: 0; stale records: 0.
+- At 2026-12-01 12:31 UTC, all 725 public event records matched the reviewed JSON. The published earnings JSON also matched the refreshed data.
+- Purged events and earnings caches, then verified dates, confirmation flags and sources for CRM, AVGO, MU, KVUE, ROKU, COST, ADBE and ORCL through the app-facing earnings API; every sample matched.
+
 ## Calendar Changes
 
 - Corrected five December dates. Original dates and source URLs are retained in `calendar_refresh_2026-12-01.json`.
