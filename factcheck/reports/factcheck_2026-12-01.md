@@ -1,12 +1,12 @@
 # Macropulse-events factcheck report
 
-Generated: 2026-12-01T10:56:49.547Z
+Generated: 2026-12-01T12:25:57.039Z
 
 Compares events.json against authoritative issuer pages.
 
 ## BOJ 2026
 
-Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-01T10:56:42.953Z)
+Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-01T12:25:52.176Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -23,7 +23,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## FOMC 2026
 
-Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-01T10:56:43.084Z)
+Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-01T12:25:52.448Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -40,7 +40,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## ECB 2026
 
-Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html (fresh at 2026-12-01T10:56:43.850Z)
+Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html (fresh at 2026-12-01T12:25:54.010Z)
 
 OK: 1, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -50,16 +50,9 @@ OK: 1, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## BLS/BEA/Census/Federal Reserve/CAO/Customs/eStat/Tankan/Michigan/NBS 2026
 
-Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-01T10:56:49.545Z)
+Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-01T12:25:57.036Z)
 
-OK: 143, Mismatch: 2, Missing: 0, Phantom: 0
-
-### Mismatch (events.json date differs from official Day 2)
-
-| id | events.json | official Day 1 | official Day 2 | label | note |
-|---|---|---|---|---|---|
-| jp_retail_202612 | 2026-12-24 | null | 2026-12-28 | jp_retail_202612 | Japan Retail Sales (商業動態統計・速報) schedule says 2026-12-28 |
-| jp_indprod_202612 | 2026-12-25 | null | 2026-12-28 | jp_indprod_202612 | Japan Industrial Production (鉱工業生産・速報) schedule says 2026-12-28 |
+OK: 145, Mismatch: 0, Missing: 0, Phantom: 0
 
 ### OK
 
@@ -140,6 +133,8 @@ OK: 143, Mismatch: 2, Missing: 0, Phantom: 0
 - jp_unemp_202612: 2026-12-25 matches Day 2 2026-12-25
 - jp_cpi_202612: 2026-12-18 matches Day 2 2026-12-18
 - jp_core_cpi_202612: 2026-12-18 matches Day 2 2026-12-18
+- jp_retail_202612: 2026-12-28 matches Day 2 2026-12-28
+- jp_indprod_202612: 2026-12-28 matches Day 2 2026-12-28
 - jp_tankan_2026Q3: 2026-10-01 matches Day 2 2026-10-01
 - jp_tankan_2026Q2: 2026-07-01 matches Day 2 2026-07-01
 - us_michigan_202604: 2026-04-10 matches Day 2 2026-04-10

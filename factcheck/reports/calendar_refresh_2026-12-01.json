@@ -1,0 +1,270 @@
+{
+  "changes": [
+    {
+      "id": "jp_retail_202612",
+      "before": "2026-12-24",
+      "date": "2026-12-28",
+      "source": "https://www.e-stat.go.jp/release-calendar"
+    },
+    {
+      "id": "jp_indprod_202612",
+      "before": "2026-12-25",
+      "date": "2026-12-28",
+      "source": "https://www.e-stat.go.jp/release-calendar"
+    },
+    {
+      "id": "uk_unemp_202612",
+      "before": "2026-12-16",
+      "date": "2026-12-15",
+      "source": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026"
+    },
+    {
+      "id": "us_empire_202612",
+      "before": "2026-12-16",
+      "date": "2026-12-15",
+      "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  ],
+  "additions": [
+    {
+      "id": "boj_202701",
+      "date": "2027-01-22",
+      "source": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "id": "fomc_202701",
+      "date": "2027-01-27",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "ecb_202702",
+      "date": "2027-02-04",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "id": "us_nfp_202701",
+      "date": "2027-01-08",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "id": "us_unemployment_202701",
+      "date": "2027-01-08",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "id": "us_nfp_202702",
+      "date": "2027-02-05",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "id": "us_unemployment_202702",
+      "date": "2027-02-05",
+      "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "id": "us_cpi_202701",
+      "date": "2027-01-13",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "id": "us_core_cpi_202701",
+      "date": "2027-01-13",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "id": "us_cpi_202702",
+      "date": "2027-02-11",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "id": "us_core_cpi_202702",
+      "date": "2027-02-11",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "id": "us_ppi_202701",
+      "date": "2027-01-14",
+      "source": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "id": "us_ppi_202702",
+      "date": "2027-02-12",
+      "source": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "id": "us_jolts_202701",
+      "date": "2027-01-05",
+      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "id": "us_jolts_202702",
+      "date": "2027-02-02",
+      "source": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "id": "jp_cpi_202701",
+      "date": "2027-01-22",
+      "source": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml"
+    },
+    {
+      "id": "jp_core_cpi_202701",
+      "date": "2027-01-22",
+      "source": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml"
+    },
+    {
+      "id": "jp_cpi_202702",
+      "date": "2027-02-19",
+      "source": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml"
+    },
+    {
+      "id": "jp_core_cpi_202702",
+      "date": "2027-02-19",
+      "source": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml"
+    },
+    {
+      "id": "jp_unemp_202701",
+      "date": "2027-01-29",
+      "source": "https://www.stat.go.jp/data/roudou/pdf/kohyo26.pdf"
+    },
+    {
+      "id": "ca_trade_202701",
+      "date": "2027-01-06",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_trade_202702",
+      "date": "2027-02-04",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_employ_202701",
+      "date": "2027-01-08",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_employ_202702",
+      "date": "2027-02-05",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_unemp_202701",
+      "date": "2027-01-08",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_unemp_202702",
+      "date": "2027-02-05",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_cpi_202701",
+      "date": "2027-01-18",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_cpi_202702",
+      "date": "2027-02-16",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_retail_202701",
+      "date": "2027-01-22",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_retail_202702",
+      "date": "2027-02-19",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "ca_gdp_202701",
+      "date": "2027-01-29",
+      "source": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
+    },
+    {
+      "id": "boc_202701",
+      "date": "2027-01-27",
+      "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+    },
+    {
+      "id": "au_employ_202701",
+      "date": "2027-01-21",
+      "source": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia"
+    },
+    {
+      "id": "au_unemp_202701",
+      "date": "2027-01-21",
+      "source": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia"
+    },
+    {
+      "id": "au_employ_202702",
+      "date": "2027-02-18",
+      "source": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia"
+    },
+    {
+      "id": "au_unemp_202702",
+      "date": "2027-02-18",
+      "source": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia"
+    },
+    {
+      "id": "au_cpi_202701_202611",
+      "date": "2027-01-06",
+      "source": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia"
+    },
+    {
+      "id": "au_cpi_202701",
+      "date": "2027-01-27",
+      "source": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia"
+    },
+    {
+      "id": "au_cpi_202702",
+      "date": "2027-02-24",
+      "source": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia"
+    },
+    {
+      "id": "au_household_202701",
+      "date": "2027-01-12",
+      "source": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator"
+    },
+    {
+      "id": "us_claims_202701",
+      "date": "2027-01-07",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202701",
+      "date": "2027-01-14",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202701",
+      "date": "2027-01-21",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202701",
+      "date": "2027-01-28",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202702",
+      "date": "2027-02-04",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202702",
+      "date": "2027-02-11",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202702",
+      "date": "2027-02-18",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    },
+    {
+      "id": "us_claims_202702",
+      "date": "2027-02-25",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp"
+    }
+  ]
+}
