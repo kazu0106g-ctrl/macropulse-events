@@ -195,14 +195,31 @@ const MANUAL_CIK = {
   CTRA: '0000858470', // Coterra Energy
   EA: '0000712515', // Electronic Arts
   EQR: '0000906107', // Equity Residential; SEC ticker metadata changed.
+  KVUE: '0001944048', // Kenvue
   MMC: '0000062709', // Marsh & McLennan
   PSKY: '0002041610', // Paramount Skydance
+  ROKU: '0001428439', // Roku
   SATS: '0001415404', // EchoStar; SEC ticker is now ECHO.
   WBA: '0001618921', // Walgreens Boots Alliance
   WBD: '0001437107', // Warner Bros. Discovery
 };
 
 const DATE_OVERRIDES = {
+  CRM: {
+    date: '2026-12-02', source: 'official_ir_manual',
+    sourceUrl: 'https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/',
+    confirmed: true, officialConfirmed: true, confidence: 'official_ir_announcement', needsReview: false,
+  },
+  AVGO: {
+    date: '2026-12-09', source: 'official_ir_manual',
+    sourceUrl: 'https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026',
+    confirmed: true, officialConfirmed: true, confidence: 'official_ir_announcement', needsReview: false,
+  },
+  MU: {
+    date: '2026-12-17', source: 'official_ir_manual',
+    sourceUrl: 'https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx',
+    confirmed: true, officialConfirmed: true, confidence: 'official_ir_announcement', needsReview: false,
+  },
   NVDA: {
     date: '2026-11-17', source: 'official_ir_manual',
     sourceUrl: 'https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2026/NVIDIA-3rd-Quarter-FY27-Financial-Results/default.aspx',
