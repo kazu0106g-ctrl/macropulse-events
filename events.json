@@ -7261,14 +7261,17 @@
   },
   {
     "id": "de_cpi_202612",
-    "name": "独CPI（消費者物価指数）",
-    "nameEn": "Germany CPI",
-    "nameCn": "德国CPI",
+    "name": "独CPI（確報）",
+    "nameEn": "Germany CPI (Final)",
+    "nameCn": "德国CPI（终值）",
     "country": "DE",
-    "date": "2026-12-23",
+    "date": "2026-12-10",
     "importance": 2,
     "forecast": null,
-    "previous": null
+    "previous": null,
+    "releaseStage": "final",
+    "referencePeriod": "2026-11",
+    "sourceUrl": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
   },
   {
     "id": "us_pce_202612",
