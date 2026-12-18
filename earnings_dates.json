@@ -10,7 +10,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:20.895Z"
+    "updatedAt": "2026-12-18T01:02:35.841Z"
   },
   "MSFT": {
     "date": "2027-01-27",
@@ -21,7 +21,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:02.999Z"
+    "updatedAt": "2026-12-18T01:05:16.123Z"
   },
   "AMZN": {
     "date": "2027-02-04",
@@ -32,7 +32,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:10.270Z"
+    "updatedAt": "2026-12-18T01:02:26.092Z"
   },
   "GOOGL": {
     "date": "2027-02-03",
@@ -43,7 +43,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:08.861Z"
+    "updatedAt": "2026-12-18T01:02:24.807Z"
   },
   "META": {
     "date": "2027-01-27",
@@ -54,7 +54,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:00.673Z"
+    "updatedAt": "2026-12-18T01:05:13.614Z"
   },
   "KO": {
     "date": "2027-02-09",
@@ -65,7 +65,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:06.017Z"
+    "updatedAt": "2026-12-18T01:03:20.278Z"
   },
   "MCD": {
     "date": "2027-02-10",
@@ -74,18 +74,16 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:57.822Z"
+    "updatedAt": "2026-12-18T01:05:11.383Z"
   },
   "NKE": {
-    "date": "2026-12-17",
-    "source": "sec_8k_yoy_estimate+alpha_vantage_calendar",
-    "confirmed": true,
-    "officialConfirmed": false,
-    "confidence": "multi_source_agreed",
-    "lastFilingDate": "2026-10-01",
-    "auxiliaryDate": "2026-12-17",
-    "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:19.463Z"
+    "date": "2027-03-30",
+    "source": "sec_8k_yoy_estimate",
+    "confirmed": false,
+    "lastFilingDate": "2026-12-17",
+    "needsReview": true,
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:05:31.616Z"
   },
   "SBUX": {
     "date": "2027-01-27",
@@ -96,7 +94,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:15.984Z"
+    "updatedAt": "2026-12-18T01:06:24.640Z"
   },
   "TSLA": {
     "date": "2027-01-27",
@@ -107,7 +105,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:25.971Z"
+    "updatedAt": "2026-12-18T01:06:33.527Z"
   },
   "NVDA": {
     "date": "2027-02-24",
@@ -116,7 +114,7 @@
     "lastFilingDate": "2026-11-17",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:26.185Z"
+    "updatedAt": "2026-12-18T01:05:39.095Z"
   },
   "LMT": {
     "date": "2027-02-04",
@@ -129,7 +127,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:49.090Z"
+    "updatedAt": "2026-12-18T01:05:03.870Z"
   },
   "UNH": {
     "date": "2027-01-26",
@@ -140,7 +138,7 @@
     "lastFilingDate": "2026-10-13",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:40.314Z"
+    "updatedAt": "2026-12-18T01:06:45.979Z"
   },
   "JNJ": {
     "date": "2027-01-20",
@@ -151,7 +149,7 @@
     "lastFilingDate": "2026-10-13",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:34.995Z"
+    "updatedAt": "2026-12-18T01:04:49.334Z"
   },
   "GOOG": {
     "date": "2027-02-03",
@@ -162,7 +160,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:09.116Z"
+    "updatedAt": "2026-12-18T01:02:25.058Z"
   },
   "AVGO": {
     "date": "2027-03-03",
@@ -171,7 +169,7 @@
     "lastFilingDate": "2026-12-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:39.798Z"
+    "updatedAt": "2026-12-18T01:02:55.792Z"
   },
   "ORCL": {
     "date": "2027-03-09",
@@ -180,7 +178,7 @@
     "lastFilingDate": "2026-12-14",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:34.730Z"
+    "updatedAt": "2026-12-18T01:05:45.961Z"
   },
   "CRM": {
     "date": "2027-02-24",
@@ -189,7 +187,7 @@
     "lastFilingDate": "2026-12-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:07.252Z"
+    "updatedAt": "2026-12-18T01:06:16.057Z"
   },
   "ADBE": {
     "date": "2027-03-11",
@@ -198,7 +196,7 @@
     "lastFilingDate": "2026-12-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:00.653Z"
+    "updatedAt": "2026-12-18T01:02:17.639Z"
   },
   "NFLX": {
     "date": "2027-01-21",
@@ -211,7 +209,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:10.421Z"
+    "updatedAt": "2026-12-18T01:05:23.079Z"
   },
   "AMD": {
     "date": "2027-02-02",
@@ -222,7 +220,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:01.260Z"
+    "updatedAt": "2026-12-18T01:02:18.254Z"
   },
   "INTC": {
     "date": "2027-01-28",
@@ -235,7 +233,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:25.335Z"
+    "updatedAt": "2026-12-18T01:04:41.177Z"
   },
   "QCOM": {
     "date": "2027-02-03",
@@ -246,7 +244,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:57.181Z"
+    "updatedAt": "2026-12-18T01:06:05.861Z"
   },
   "IBM": {
     "date": "2027-01-27",
@@ -257,7 +255,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:21.750Z"
+    "updatedAt": "2026-12-18T01:04:37.781Z"
   },
   "TXN": {
     "date": "2027-01-26",
@@ -268,7 +266,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:26.452Z"
+    "updatedAt": "2026-12-18T01:06:33.951Z"
   },
   "INTU": {
     "date": "2027-02-25",
@@ -277,7 +275,7 @@
     "lastFilingDate": "2026-11-19",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:29.591Z"
+    "updatedAt": "2026-12-18T01:04:44.495Z"
   },
   "NOW": {
     "date": "2027-01-27",
@@ -288,7 +286,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:10.084Z"
+    "updatedAt": "2026-12-18T01:06:19.238Z"
   },
   "ADI": {
     "date": "2027-02-17",
@@ -297,7 +295,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:18.727Z"
+    "updatedAt": "2026-12-18T01:02:33.669Z"
   },
   "LRCX": {
     "date": "2027-01-27",
@@ -308,7 +306,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:44.320Z"
+    "updatedAt": "2026-12-18T01:04:58.789Z"
   },
   "KLAC": {
     "date": "2027-02-04",
@@ -321,18 +319,16 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:40.566Z"
+    "updatedAt": "2026-12-18T01:04:55.173Z"
   },
   "MU": {
-    "date": "2026-12-17",
-    "source": "official_ir_manual",
-    "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
-    "confirmed": true,
-    "officialConfirmed": true,
-    "confidence": "official_ir_announcement",
-    "needsReview": false,
-    "lastFilingDate": "2026-09-30",
-    "updatedAt": "2026-12-17T02:00:02.709Z"
+    "date": "2027-03-17",
+    "source": "sec_8k_yoy_estimate",
+    "confirmed": false,
+    "lastFilingDate": "2026-12-17",
+    "needsReview": true,
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:05:15.711Z"
   },
   "MRVL": {
     "date": "2027-03-04",
@@ -341,7 +337,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:11.366Z"
+    "updatedAt": "2026-12-18T01:07:25.457Z"
   },
   "NXPI": {
     "date": "2027-02-01",
@@ -354,7 +350,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:27.689Z"
+    "updatedAt": "2026-12-18T01:05:40.278Z"
   },
   "CDNS": {
     "date": "2027-02-16",
@@ -363,7 +359,7 @@
     "lastFilingDate": "2026-10-26",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:43.563Z"
+    "updatedAt": "2026-12-18T01:03:00.027Z"
   },
   "SNPS": {
     "date": "2027-02-24",
@@ -372,7 +368,7 @@
     "lastFilingDate": "2026-12-08",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:19.780Z"
+    "updatedAt": "2026-12-18T01:06:28.541Z"
   },
   "SMCI": {
     "date": "2027-02-02",
@@ -383,7 +379,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:18.629Z"
+    "updatedAt": "2026-12-18T01:06:26.989Z"
   },
   "PANW": {
     "date": "2027-02-16",
@@ -392,7 +388,7 @@
     "lastFilingDate": "2026-11-18",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:36.775Z"
+    "updatedAt": "2026-12-18T01:05:48.085Z"
   },
   "CRWD": {
     "date": "2027-03-02",
@@ -401,7 +397,7 @@
     "lastFilingDate": "2026-11-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:17.871Z"
+    "updatedAt": "2026-12-18T01:03:31.831Z"
   },
   "FTNT": {
     "date": "2027-02-04",
@@ -412,7 +408,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:57.641Z"
+    "updatedAt": "2026-12-18T01:04:14.874Z"
   },
   "ZS": {
     "date": "2027-02-25",
@@ -421,7 +417,7 @@
     "lastFilingDate": "2026-11-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:15.309Z"
+    "updatedAt": "2026-12-18T01:07:32.795Z"
   },
   "DDOG": {
     "date": "2027-02-09",
@@ -432,7 +428,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:21.240Z"
+    "updatedAt": "2026-12-18T01:03:35.443Z"
   },
   "OKTA": {
     "date": "2027-03-03",
@@ -441,7 +437,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:12.113Z"
+    "updatedAt": "2026-12-18T01:07:26.822Z"
   },
   "MDB": {
     "date": "2027-03-01",
@@ -450,7 +446,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:10.597Z"
+    "updatedAt": "2026-12-18T01:07:23.912Z"
   },
   "WDAY": {
     "date": "2027-02-23",
@@ -459,7 +455,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:58.439Z"
+    "updatedAt": "2026-12-18T01:07:04.658Z"
   },
   "PYPL": {
     "date": "2027-02-02",
@@ -470,7 +466,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:38.664Z"
+    "updatedAt": "2026-12-18T01:05:49.789Z"
   },
   "COIN": {
     "date": "2027-02-11",
@@ -479,7 +475,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:07.482Z"
+    "updatedAt": "2026-12-18T01:03:21.725Z"
   },
   "PLTR": {
     "date": "2027-02-01",
@@ -490,7 +486,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:36.343Z"
+    "updatedAt": "2026-12-18T01:05:47.465Z"
   },
   "MSTR": {
     "date": "2027-02-04",
@@ -501,7 +497,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:07.955Z"
+    "updatedAt": "2026-12-18T01:07:19.796Z"
   },
   "ABNB": {
     "date": "2027-02-11",
@@ -510,7 +506,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:02.892Z"
+    "updatedAt": "2026-12-18T01:02:19.825Z"
   },
   "UBER": {
     "date": "2027-02-03",
@@ -521,7 +517,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:36.270Z"
+    "updatedAt": "2026-12-18T01:06:42.441Z"
   },
   "SNAP": {
     "date": "2027-02-03",
@@ -532,7 +528,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:13.549Z"
+    "updatedAt": "2026-12-18T01:07:31.270Z"
   },
   "DOCU": {
     "date": "2027-03-16",
@@ -541,7 +537,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:09.572Z"
+    "updatedAt": "2026-12-18T01:07:22.388Z"
   },
   "ZM": {
     "date": "2027-02-24",
@@ -550,7 +546,7 @@
     "lastFilingDate": "2026-11-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:15.050Z"
+    "updatedAt": "2026-12-18T01:07:32.554Z"
   },
   "JPM": {
     "date": "2027-01-14",
@@ -563,7 +559,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:35.813Z"
+    "updatedAt": "2026-12-18T01:04:50.050Z"
   },
   "BAC": {
     "date": "2027-01-15",
@@ -576,7 +572,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:32.040Z"
+    "updatedAt": "2026-12-18T01:02:48.116Z"
   },
   "WFC": {
     "date": "2027-01-14",
@@ -589,7 +585,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:53.360Z"
+    "updatedAt": "2026-12-18T01:06:57.791Z"
   },
   "C": {
     "date": "2027-01-14",
@@ -602,7 +598,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:02.335Z"
+    "updatedAt": "2026-12-18T01:03:16.778Z"
   },
   "GS": {
     "date": "2027-01-21",
@@ -615,7 +611,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:09.641Z"
+    "updatedAt": "2026-12-18T01:04:26.063Z"
   },
   "MS": {
     "date": "2027-01-21",
@@ -628,7 +624,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:08.168Z"
+    "updatedAt": "2026-12-18T01:05:20.625Z"
   },
   "BLK": {
     "date": "2027-01-21",
@@ -641,7 +637,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:35.035Z"
+    "updatedAt": "2026-12-18T01:02:50.794Z"
   },
   "SCHW": {
     "date": "2027-01-20",
@@ -652,7 +648,7 @@
     "lastFilingDate": "2026-10-15",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:56.116Z"
+    "updatedAt": "2026-12-18T01:03:11.226Z"
   },
   "AXP": {
     "date": "2027-01-29",
@@ -663,7 +659,7 @@
     "lastFilingDate": "2026-10-23",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:13.278Z"
+    "updatedAt": "2026-12-18T01:02:28.813Z"
   },
   "V": {
     "date": "2027-02-04",
@@ -676,7 +672,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:46.545Z"
+    "updatedAt": "2026-12-18T01:06:52.217Z"
   },
   "MA": {
     "date": "2027-02-04",
@@ -689,7 +685,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:56.307Z"
+    "updatedAt": "2026-12-18T01:05:10.023Z"
   },
   "USB": {
     "date": "2027-01-15",
@@ -702,7 +698,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:35.974Z"
+    "updatedAt": "2026-12-18T01:06:42.201Z"
   },
   "PGR": {
     "date": "2027-01-27",
@@ -713,7 +709,7 @@
     "lastFilingDate": "2026-10-14",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:51.828Z"
+    "updatedAt": "2026-12-18T01:06:00.009Z"
   },
   "CB": {
     "date": "2027-02-02",
@@ -724,7 +720,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:58.253Z"
+    "updatedAt": "2026-12-18T01:03:13.153Z"
   },
   "SPGI": {
     "date": "2027-02-09",
@@ -735,7 +731,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:07.010Z"
+    "updatedAt": "2026-12-18T01:06:15.813Z"
   },
   "ICE": {
     "date": "2027-02-04",
@@ -746,7 +742,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:25.883Z"
+    "updatedAt": "2026-12-18T01:04:41.673Z"
   },
   "CME": {
     "date": "2027-02-03",
@@ -757,7 +753,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:04.388Z"
+    "updatedAt": "2026-12-18T01:03:18.556Z"
   },
   "COF": {
     "date": "2027-01-28",
@@ -770,7 +766,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:45.810Z"
+    "updatedAt": "2026-12-18T01:03:02.016Z"
   },
   "LLY": {
     "date": "2027-02-03",
@@ -781,7 +777,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:47.833Z"
+    "updatedAt": "2026-12-18T01:05:02.836Z"
   },
   "PFE": {
     "date": "2027-02-02",
@@ -792,7 +788,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:40.592Z"
+    "updatedAt": "2026-12-18T01:05:51.257Z"
   },
   "ABBV": {
     "date": "2027-02-03",
@@ -803,7 +799,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:56:59.910Z"
+    "updatedAt": "2026-12-18T01:02:16.880Z"
   },
   "MRK": {
     "date": "2027-02-02",
@@ -814,7 +810,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:59.866Z"
+    "updatedAt": "2026-12-18T01:05:13.042Z"
   },
   "TMO": {
     "date": "2027-02-04",
@@ -827,7 +823,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:29.364Z"
+    "updatedAt": "2026-12-18T01:06:36.197Z"
   },
   "ABT": {
     "date": "2027-01-28",
@@ -840,7 +836,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:56:59.331Z"
+    "updatedAt": "2026-12-18T01:02:16.322Z"
   },
   "DHR": {
     "date": "2027-01-27",
@@ -851,7 +847,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:20.143Z"
+    "updatedAt": "2026-12-18T01:03:34.228Z"
   },
   "BMY": {
     "date": "2027-02-04",
@@ -862,7 +858,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:39.168Z"
+    "updatedAt": "2026-12-18T01:02:55.136Z"
   },
   "AMGN": {
     "date": "2027-02-02",
@@ -873,7 +869,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:17.700Z"
+    "updatedAt": "2026-12-18T01:02:32.459Z"
   },
   "GILD": {
     "date": "2027-02-09",
@@ -884,7 +880,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:07.772Z"
+    "updatedAt": "2026-12-18T01:04:23.816Z"
   },
   "VRTX": {
     "date": "2027-02-11",
@@ -893,7 +889,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:43.327Z"
+    "updatedAt": "2026-12-18T01:06:49.398Z"
   },
   "REGN": {
     "date": "2027-01-29",
@@ -904,7 +900,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:01.389Z"
+    "updatedAt": "2026-12-18T01:06:10.196Z"
   },
   "CI": {
     "date": "2027-02-04",
@@ -915,7 +911,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:00.293Z"
+    "updatedAt": "2026-12-18T01:03:14.929Z"
   },
   "ELV": {
     "date": "2027-01-27",
@@ -926,7 +922,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:38.197Z"
+    "updatedAt": "2026-12-18T01:03:54.235Z"
   },
   "ISRG": {
     "date": "2027-01-28",
@@ -939,7 +935,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:30.002Z"
+    "updatedAt": "2026-12-18T01:04:44.889Z"
   },
   "SYK": {
     "date": "2027-02-04",
@@ -952,7 +948,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:18.384Z"
+    "updatedAt": "2026-12-18T01:06:26.747Z"
   },
   "BSX": {
     "date": "2027-02-03",
@@ -963,7 +959,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:38.309Z"
+    "updatedAt": "2026-12-18T01:02:54.307Z"
   },
   "MDT": {
     "date": "2027-02-16",
@@ -972,7 +968,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:59.043Z"
+    "updatedAt": "2026-12-18T01:05:12.251Z"
   },
   "BIIB": {
     "date": "2027-02-05",
@@ -983,7 +979,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-05",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:34.618Z"
+    "updatedAt": "2026-12-18T01:02:50.551Z"
   },
   "DXCM": {
     "date": "2027-02-11",
@@ -992,7 +988,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:23.922Z"
+    "updatedAt": "2026-12-18T01:03:38.443Z"
   },
   "IDXX": {
     "date": "2027-02-01",
@@ -1003,7 +999,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:22.497Z"
+    "updatedAt": "2026-12-18T01:04:38.519Z"
   },
   "ZTS": {
     "date": "2027-02-11",
@@ -1012,7 +1008,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:03.462Z"
+    "updatedAt": "2026-12-18T01:07:14.185Z"
   },
   "WMT": {
     "date": "2027-02-18",
@@ -1021,7 +1017,7 @@
     "lastFilingDate": "2026-11-19",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:50.076Z"
+    "updatedAt": "2026-12-18T01:06:55.154Z"
   },
   "COST": {
     "date": "2027-03-04",
@@ -1030,7 +1026,7 @@
     "lastFilingDate": "2026-12-10",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:15.613Z"
+    "updatedAt": "2026-12-18T01:03:29.838Z"
   },
   "PG": {
     "date": "2027-01-28",
@@ -1043,7 +1039,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:50.838Z"
+    "updatedAt": "2026-12-18T01:05:59.372Z"
   },
   "PEP": {
     "date": "2027-02-02",
@@ -1054,7 +1050,7 @@
     "lastFilingDate": "2026-10-08",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:39.761Z"
+    "updatedAt": "2026-12-18T01:05:50.684Z"
   },
   "LOW": {
     "date": "2027-02-24",
@@ -1063,7 +1059,7 @@
     "lastFilingDate": "2026-11-18",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:50.392Z"
+    "updatedAt": "2026-12-18T01:05:05.098Z"
   },
   "HD": {
     "date": "2027-02-23",
@@ -1072,7 +1068,7 @@
     "lastFilingDate": "2026-11-17",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:15.516Z"
+    "updatedAt": "2026-12-18T01:04:32.297Z"
   },
   "TJX": {
     "date": "2027-02-24",
@@ -1081,7 +1077,7 @@
     "lastFilingDate": "2026-11-18",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:29.860Z"
+    "updatedAt": "2026-12-18T01:06:36.868Z"
   },
   "TGT": {
     "date": "2027-03-02",
@@ -1090,7 +1086,7 @@
     "lastFilingDate": "2026-11-18",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:24.145Z"
+    "updatedAt": "2026-12-18T01:06:31.704Z"
   },
   "DIS": {
     "date": "2027-02-01",
@@ -1101,7 +1097,7 @@
     "lastFilingDate": "2026-11-17",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:50.969Z"
+    "updatedAt": "2026-12-18T01:06:55.770Z"
   },
   "CMCSA": {
     "date": "2027-02-04",
@@ -1114,7 +1110,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:08.129Z"
+    "updatedAt": "2026-12-18T01:03:22.278Z"
   },
   "MDLZ": {
     "date": "2027-02-02",
@@ -1125,7 +1121,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:06.143Z"
+    "updatedAt": "2026-12-18T01:05:18.450Z"
   },
   "MO": {
     "date": "2027-02-04",
@@ -1138,7 +1134,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:09.850Z"
+    "updatedAt": "2026-12-18T01:02:25.692Z"
   },
   "PM": {
     "date": "2027-02-05",
@@ -1149,7 +1145,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-02-05",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:42.252Z"
+    "updatedAt": "2026-12-18T01:05:52.563Z"
   },
   "CL": {
     "date": "2027-01-29",
@@ -1160,7 +1156,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:07.830Z"
+    "updatedAt": "2026-12-18T01:03:22.023Z"
   },
   "KHC": {
     "date": "2027-02-10",
@@ -1169,7 +1165,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:42.088Z"
+    "updatedAt": "2026-12-18T01:04:56.261Z"
   },
   "MNST": {
     "date": "2027-02-25",
@@ -1178,7 +1174,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:07.457Z"
+    "updatedAt": "2026-12-18T01:05:19.796Z"
   },
   "KDP": {
     "date": "2027-02-23",
@@ -1187,7 +1183,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:37.084Z"
+    "updatedAt": "2026-12-18T01:04:51.526Z"
   },
   "ORLY": {
     "date": "2027-02-03",
@@ -1198,7 +1194,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:27.930Z"
+    "updatedAt": "2026-12-18T01:05:40.536Z"
   },
   "YUM": {
     "date": "2027-02-03",
@@ -1209,7 +1205,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:02.104Z"
+    "updatedAt": "2026-12-18T01:07:10.777Z"
   },
   "CMG": {
     "date": "2027-02-02",
@@ -1220,7 +1216,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:57.813Z"
+    "updatedAt": "2026-12-18T01:03:12.740Z"
   },
   "DPZ": {
     "date": "2027-01-12",
@@ -1229,7 +1225,7 @@
     "lastFilingDate": "2026-10-13",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:29.160Z"
+    "updatedAt": "2026-12-18T01:03:44.490Z"
   },
   "BKNG": {
     "date": "2027-02-17",
@@ -1238,7 +1234,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:37.109Z"
+    "updatedAt": "2026-12-18T01:02:53.264Z"
   },
   "EXPE": {
     "date": "2027-02-11",
@@ -1247,7 +1243,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:48.487Z"
+    "updatedAt": "2026-12-18T01:04:06.106Z"
   },
   "MAR": {
     "date": "2027-02-09",
@@ -1258,7 +1254,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:54.927Z"
+    "updatedAt": "2026-12-18T01:05:08.830Z"
   },
   "HLT": {
     "date": "2027-02-10",
@@ -1267,7 +1263,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:15.086Z"
+    "updatedAt": "2026-12-18T01:04:31.893Z"
   },
   "CAT": {
     "date": "2027-02-04",
@@ -1280,7 +1276,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:49.057Z"
+    "updatedAt": "2026-12-18T01:03:04.765Z"
   },
   "DE": {
     "date": "2027-02-18",
@@ -1289,7 +1285,7 @@
     "lastFilingDate": "2026-11-25",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:22.218Z"
+    "updatedAt": "2026-12-18T01:03:36.342Z"
   },
   "HON": {
     "date": "2027-02-04",
@@ -1302,7 +1298,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:15.946Z"
+    "updatedAt": "2026-12-18T01:04:32.881Z"
   },
   "UNP": {
     "date": "2027-01-26",
@@ -1313,7 +1309,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:37.924Z"
+    "updatedAt": "2026-12-18T01:06:43.773Z"
   },
   "UPS": {
     "date": "2027-01-26",
@@ -1324,7 +1320,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:38.984Z"
+    "updatedAt": "2026-12-18T01:06:44.739Z"
   },
   "FDX": {
     "date": "2027-01-27",
@@ -1333,7 +1329,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:52.969Z"
+    "updatedAt": "2026-12-18T01:04:10.050Z"
   },
   "BA": {
     "date": "2027-01-26",
@@ -1344,7 +1340,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:36.687Z"
+    "updatedAt": "2026-12-18T01:02:52.801Z"
   },
   "RTX": {
     "date": "2027-01-26",
@@ -1355,7 +1351,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:58.676Z"
+    "updatedAt": "2026-12-18T01:06:07.218Z"
   },
   "GE": {
     "date": "2027-01-28",
@@ -1368,7 +1364,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:02.180Z"
+    "updatedAt": "2026-12-18T01:04:19.061Z"
   },
   "NOC": {
     "date": "2027-01-26",
@@ -1379,7 +1375,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:22.689Z"
+    "updatedAt": "2026-12-18T01:05:34.373Z"
   },
   "GD": {
     "date": "2027-01-27",
@@ -1390,7 +1386,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:04.798Z"
+    "updatedAt": "2026-12-18T01:04:21.051Z"
   },
   "ETN": {
     "date": "2027-02-02",
@@ -1401,7 +1397,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:33.495Z"
+    "updatedAt": "2026-12-18T01:03:48.715Z"
   },
   "PH": {
     "date": "2027-02-04",
@@ -1414,7 +1410,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:37.934Z"
+    "updatedAt": "2026-12-18T01:05:49.004Z"
   },
   "EMR": {
     "date": "2027-02-02",
@@ -1425,7 +1421,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:39.025Z"
+    "updatedAt": "2026-12-18T01:03:55.145Z"
   },
   "MMM": {
     "date": "2027-01-19",
@@ -1436,7 +1432,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:56:58.320Z"
+    "updatedAt": "2026-12-18T01:02:14.960Z"
   },
   "ADP": {
     "date": "2027-01-27",
@@ -1447,7 +1443,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:28.161Z"
+    "updatedAt": "2026-12-18T01:02:43.966Z"
   },
   "PAYX": {
     "date": "2026-12-22",
@@ -1460,7 +1456,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:38.423Z"
+    "updatedAt": "2026-12-18T01:05:49.539Z"
   },
   "XOM": {
     "date": "2027-01-29",
@@ -1471,7 +1467,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:50.235Z"
+    "updatedAt": "2026-12-18T01:04:07.557Z"
   },
   "CVX": {
     "date": "2027-01-29",
@@ -1482,7 +1478,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:57.276Z"
+    "updatedAt": "2026-12-18T01:03:12.272Z"
   },
   "COP": {
     "date": "2027-02-04",
@@ -1493,7 +1489,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:09.904Z"
+    "updatedAt": "2026-12-18T01:03:24.248Z"
   },
   "EOG": {
     "date": "2027-02-23",
@@ -1502,7 +1498,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:39.922Z"
+    "updatedAt": "2026-12-18T01:03:56.245Z"
   },
   "SLB": {
     "date": "2027-01-22",
@@ -1513,7 +1509,7 @@
     "lastFilingDate": "2026-10-23",
     "auxiliaryDate": "2027-01-22",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:08.966Z"
+    "updatedAt": "2026-12-18T01:06:17.916Z"
   },
   "PSX": {
     "date": "2027-02-03",
@@ -1524,7 +1520,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:42.899Z"
+    "updatedAt": "2026-12-18T01:05:53.019Z"
   },
   "MPC": {
     "date": "2027-02-02",
@@ -1535,7 +1531,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:54.645Z"
+    "updatedAt": "2026-12-18T01:05:08.589Z"
   },
   "OXY": {
     "date": "2027-02-17",
@@ -1546,7 +1542,7 @@
     "lastFilingDate": "2026-11-09",
     "auxiliaryDate": "2027-02-17",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:28.605Z"
+    "updatedAt": "2026-12-18T01:05:41.111Z"
   },
   "VLO": {
     "date": "2027-01-28",
@@ -1557,7 +1553,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-28",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:41.484Z"
+    "updatedAt": "2026-12-18T01:06:47.114Z"
   },
   "FANG": {
     "date": "2027-01-11",
@@ -1566,7 +1562,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:24.847Z"
+    "updatedAt": "2026-12-18T01:03:40.118Z"
   },
   "NEE": {
     "date": "2027-01-26",
@@ -1577,7 +1573,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:18.620Z"
+    "updatedAt": "2026-12-18T01:05:30.833Z"
   },
   "SO": {
     "date": "2027-02-18",
@@ -1586,7 +1582,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:13.962Z"
+    "updatedAt": "2026-12-18T01:06:22.752Z"
   },
   "DUK": {
     "date": "2027-02-09",
@@ -1597,7 +1593,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:32.526Z"
+    "updatedAt": "2026-12-18T01:03:47.833Z"
   },
   "XEL": {
     "date": "2027-02-04",
@@ -1608,7 +1604,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:01.034Z"
+    "updatedAt": "2026-12-18T01:07:07.986Z"
   },
   "PLD": {
     "date": "2027-01-21",
@@ -1621,7 +1617,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:52.717Z"
+    "updatedAt": "2026-12-18T01:06:00.633Z"
   },
   "EQIX": {
     "date": "2027-02-10",
@@ -1630,7 +1626,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:41.988Z"
+    "updatedAt": "2026-12-18T01:04:00.302Z"
   },
   "AMT": {
     "date": "2027-02-23",
@@ -1639,7 +1635,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:15.184Z"
+    "updatedAt": "2026-12-18T01:02:30.488Z"
   },
   "LIN": {
     "date": "2027-02-04",
@@ -1650,7 +1646,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:48.587Z"
+    "updatedAt": "2026-12-18T01:05:03.378Z"
   },
   "SHW": {
     "date": "2027-02-04",
@@ -1663,7 +1659,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:10.764Z"
+    "updatedAt": "2026-12-18T01:06:19.892Z"
   },
   "VZ": {
     "date": "2027-01-29",
@@ -1674,7 +1670,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:43.073Z"
+    "updatedAt": "2026-12-18T01:06:48.870Z"
   },
   "T": {
     "date": "2027-01-27",
@@ -1685,7 +1681,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:26.350Z"
+    "updatedAt": "2026-12-18T01:02:40.596Z"
   },
   "TMUS": {
     "date": "2027-01-28",
@@ -1698,7 +1694,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:21.929Z"
+    "updatedAt": "2026-12-18T01:06:29.609Z"
   },
   "BRK-B": {
     "date": "2027-03-01",
@@ -1707,7 +1703,7 @@
     "lastFilingDate": "2026-11-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:33.871Z"
+    "updatedAt": "2026-12-18T01:02:49.852Z"
   },
   "CVS": {
     "date": "2027-02-09",
@@ -1718,7 +1714,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:19.897Z"
+    "updatedAt": "2026-12-18T01:03:33.935Z"
   },
   "EA": {
     "date": "2027-01-26",
@@ -1727,7 +1723,7 @@
     "lastFilingDate": "2026-05-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:37.637Z"
+    "updatedAt": "2026-12-18T01:03:53.681Z"
   },
   "F": {
     "date": "2027-02-09",
@@ -1738,7 +1734,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:57.400Z"
+    "updatedAt": "2026-12-18T01:04:14.632Z"
   },
   "GM": {
     "date": "2027-01-26",
@@ -1749,7 +1745,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:06.268Z"
+    "updatedAt": "2026-12-18T01:04:22.309Z"
   },
   "CCL": {
     "date": "2026-12-18",
@@ -1760,7 +1756,7 @@
     "lastFilingDate": "2026-09-29",
     "auxiliaryDate": "2026-12-18",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:46.927Z"
+    "updatedAt": "2026-12-18T01:03:02.894Z"
   },
   "DAL": {
     "date": "2027-01-12",
@@ -1771,7 +1767,7 @@
     "lastFilingDate": "2026-10-09",
     "auxiliaryDate": "2027-01-12",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:23.152Z"
+    "updatedAt": "2026-12-18T01:03:37.693Z"
   },
   "UAL": {
     "date": "2027-01-19",
@@ -1782,7 +1778,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:38.503Z"
+    "updatedAt": "2026-12-18T01:06:44.247Z"
   },
   "LUV": {
     "date": "2027-01-27",
@@ -1793,7 +1789,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:14.450Z"
+    "updatedAt": "2026-12-18T01:06:23.159Z"
   },
   "ASML": {
     "date": "2027-01-27",
@@ -1806,7 +1802,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:03.714Z"
+    "updatedAt": "2026-12-18T01:07:14.427Z"
   },
   "ARM": {
     "date": "2027-02-03",
@@ -1817,7 +1813,7 @@
     "lastFilingDate": "2026-11-23",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:03.954Z"
+    "updatedAt": "2026-12-18T01:07:14.678Z"
   },
   "TSM": {
     "date": "2027-01-21",
@@ -1825,12 +1821,12 @@
     "confirmed": false,
     "officialConfirmed": false,
     "confidence": "auxiliary_conflicts_with_sec_estimate",
-    "lastFilingDate": "2026-11-13",
-    "secEstimateDate": "2027-02-12",
+    "lastFilingDate": "2026-12-17",
+    "secEstimateDate": "2027-03-18",
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:04.195Z"
+    "updatedAt": "2026-12-18T01:07:14.920Z"
   },
   "BABA": {
     "date": "2027-03-05",
@@ -1839,7 +1835,7 @@
     "lastFilingDate": "2026-12-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:04.435Z"
+    "updatedAt": "2026-12-18T01:07:15.160Z"
   },
   "PDD": {
     "date": "2027-03-25",
@@ -1848,7 +1844,7 @@
     "lastFilingDate": "2026-12-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:04.683Z"
+    "updatedAt": "2026-12-18T01:07:15.407Z"
   },
   "JD": {
     "date": "2027-03-16",
@@ -1857,7 +1853,7 @@
     "lastFilingDate": "2026-12-15",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:04.931Z"
+    "updatedAt": "2026-12-18T01:07:15.648Z"
   },
   "BIDU": {
     "date": "2027-03-17",
@@ -1866,7 +1862,7 @@
     "lastFilingDate": "2026-12-16",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:05.188Z"
+    "updatedAt": "2026-12-18T01:07:15.941Z"
   },
   "NIO": {
     "date": "2027-03-02",
@@ -1875,7 +1871,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:05.438Z"
+    "updatedAt": "2026-12-18T01:07:16.186Z"
   },
   "TM": {
     "date": "2027-02-05",
@@ -1888,7 +1884,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:05.815Z"
+    "updatedAt": "2026-12-18T01:07:16.429Z"
   },
   "SONY": {
     "date": "2027-02-04",
@@ -1901,7 +1897,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:06.069Z"
+    "updatedAt": "2026-12-18T01:07:16.704Z"
   },
   "SPOT": {
     "date": "2027-02-09",
@@ -1914,7 +1910,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:06.324Z"
+    "updatedAt": "2026-12-18T01:07:16.946Z"
   },
   "XYZ": {
     "date": "2027-02-25",
@@ -1923,7 +1919,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:36.019Z"
+    "updatedAt": "2026-12-18T01:02:52.057Z"
   },
   "MMC": {
     "date": "2027-01-28",
@@ -1932,7 +1928,7 @@
     "lastFilingDate": "2026-10-15",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:10.854Z"
+    "updatedAt": "2026-12-18T01:07:24.253Z"
   },
   "WBA": {
     "date": "2027-01-12",
@@ -1941,7 +1937,7 @@
     "lastFilingDate": "2025-06-26",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:14.701Z"
+    "updatedAt": "2026-12-18T01:07:32.281Z"
   },
   "AOS": {
     "date": "2027-02-04",
@@ -1954,18 +1950,16 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:56:58.750Z"
+    "updatedAt": "2026-12-18T01:02:15.541Z"
   },
   "ACN": {
-    "date": "2026-12-17",
-    "source": "sec_8k_yoy_estimate+alpha_vantage_calendar",
-    "confirmed": true,
-    "officialConfirmed": false,
-    "confidence": "multi_source_agreed",
-    "lastFilingDate": "2026-10-01",
-    "auxiliaryDate": "2026-12-17",
-    "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:00.396Z"
+    "date": "2027-03-18",
+    "source": "sec_8k_yoy_estimate",
+    "confirmed": false,
+    "lastFilingDate": "2026-12-17",
+    "needsReview": true,
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:02:17.366Z"
   },
   "AES": {
     "date": "2027-02-26",
@@ -1985,7 +1979,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:01.932Z"
+    "updatedAt": "2026-12-18T01:02:18.721Z"
   },
   "A": {
     "date": "2027-02-24",
@@ -1994,7 +1988,7 @@
     "lastFilingDate": "2026-11-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:02.208Z"
+    "updatedAt": "2026-12-18T01:02:19.034Z"
   },
   "APD": {
     "date": "2027-01-29",
@@ -2005,7 +1999,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:02.631Z"
+    "updatedAt": "2026-12-18T01:02:19.574Z"
   },
   "AKAM": {
     "date": "2027-02-18",
@@ -2014,7 +2008,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:03.811Z"
+    "updatedAt": "2026-12-18T01:02:20.815Z"
   },
   "ALB": {
     "date": "2027-02-10",
@@ -2023,7 +2017,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:04.590Z"
+    "updatedAt": "2026-12-18T01:02:21.524Z"
   },
   "ARE": {
     "date": "2027-01-25",
@@ -2034,7 +2028,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-01-25",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:05.447Z"
+    "updatedAt": "2026-12-18T01:02:21.805Z"
   },
   "ALGN": {
     "date": "2027-02-03",
@@ -2045,7 +2039,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:06.498Z"
+    "updatedAt": "2026-12-18T01:02:22.694Z"
   },
   "ALLE": {
     "date": "2027-02-16",
@@ -2054,7 +2048,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:07.107Z"
+    "updatedAt": "2026-12-18T01:02:23.156Z"
   },
   "LNT": {
     "date": "2027-02-19",
@@ -2063,7 +2057,7 @@
     "lastFilingDate": "2026-10-30",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:07.752Z"
+    "updatedAt": "2026-12-18T01:02:23.619Z"
   },
   "ALL": {
     "date": "2027-02-03",
@@ -2074,7 +2068,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:08.609Z"
+    "updatedAt": "2026-12-18T01:02:24.556Z"
   },
   "AMCR": {
     "date": "2027-02-02",
@@ -2085,7 +2079,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:10.752Z"
+    "updatedAt": "2026-12-18T01:02:26.543Z"
   },
   "AEE": {
     "date": "2027-02-10",
@@ -2094,7 +2088,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:11.624Z"
+    "updatedAt": "2026-12-18T01:02:27.328Z"
   },
   "AEP": {
     "date": "2027-02-11",
@@ -2103,7 +2097,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:12.040Z"
+    "updatedAt": "2026-12-18T01:02:27.725Z"
   },
   "AIG": {
     "date": "2027-02-09",
@@ -2114,7 +2108,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:13.722Z"
+    "updatedAt": "2026-12-18T01:02:29.219Z"
   },
   "AWK": {
     "date": "2027-02-17",
@@ -2123,7 +2117,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:15.957Z"
+    "updatedAt": "2026-12-18T01:02:31.079Z"
   },
   "AMP": {
     "date": "2027-02-04",
@@ -2136,7 +2130,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:16.274Z"
+    "updatedAt": "2026-12-18T01:02:31.332Z"
   },
   "AME": {
     "date": "2027-02-02",
@@ -2147,7 +2141,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:16.910Z"
+    "updatedAt": "2026-12-18T01:02:31.876Z"
   },
   "APH": {
     "date": "2027-01-27",
@@ -2158,7 +2152,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:18.474Z"
+    "updatedAt": "2026-12-18T01:02:33.412Z"
   },
   "AON": {
     "date": "2027-01-29",
@@ -2169,7 +2163,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:19.393Z"
+    "updatedAt": "2026-12-18T01:02:34.605Z"
   },
   "APA": {
     "date": "2027-01-19",
@@ -2178,7 +2172,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:19.645Z"
+    "updatedAt": "2026-12-18T01:02:34.855Z"
   },
   "APO": {
     "date": "2027-02-08",
@@ -2189,7 +2183,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:20.476Z"
+    "updatedAt": "2026-12-18T01:02:35.428Z"
   },
   "APP": {
     "date": "2027-02-10",
@@ -2198,7 +2192,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:21.950Z"
+    "updatedAt": "2026-12-18T01:02:36.676Z"
   },
   "APTV": {
     "date": "2027-02-01",
@@ -2209,7 +2203,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:22.518Z"
+    "updatedAt": "2026-12-18T01:02:37.099Z"
   },
   "ACGL": {
     "date": "2027-02-08",
@@ -2220,7 +2214,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:23.870Z"
+    "updatedAt": "2026-12-18T01:02:38.131Z"
   },
   "ADM": {
     "date": "2027-02-02",
@@ -2231,7 +2225,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:24.162Z"
+    "updatedAt": "2026-12-18T01:02:38.445Z"
   },
   "ARES": {
     "date": "2027-02-04",
@@ -2242,7 +2236,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:24.971Z"
+    "updatedAt": "2026-12-18T01:02:39.227Z"
   },
   "ANET": {
     "date": "2027-02-11",
@@ -2251,7 +2245,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:25.280Z"
+    "updatedAt": "2026-12-18T01:02:39.478Z"
   },
   "AJG": {
     "date": "2027-02-04",
@@ -2264,7 +2258,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:25.552Z"
+    "updatedAt": "2026-12-18T01:02:39.763Z"
   },
   "AIZ": {
     "date": "2027-02-09",
@@ -2275,7 +2269,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:25.811Z"
+    "updatedAt": "2026-12-18T01:02:40.024Z"
   },
   "ATO": {
     "date": "2027-02-02",
@@ -2286,7 +2280,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:27.057Z"
+    "updatedAt": "2026-12-18T01:02:41.781Z"
   },
   "ADSK": {
     "date": "2027-02-25",
@@ -2295,7 +2289,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:27.577Z"
+    "updatedAt": "2026-12-18T01:02:42.848Z"
   },
   "AZO": {
     "date": "2027-03-02",
@@ -2304,7 +2298,7 @@
     "lastFilingDate": "2026-12-08",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:28.791Z"
+    "updatedAt": "2026-12-18T01:02:44.774Z"
   },
   "AVB": {
     "date": "2027-01-28",
@@ -2313,7 +2307,7 @@
     "lastFilingDate": "2026-07-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:29.043Z"
+    "updatedAt": "2026-12-18T01:02:45.093Z"
   },
   "AVY": {
     "date": "2027-02-03",
@@ -2324,7 +2318,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:29.686Z"
+    "updatedAt": "2026-12-18T01:02:45.906Z"
   },
   "AXON": {
     "date": "2027-02-23",
@@ -2333,7 +2327,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:30.354Z"
+    "updatedAt": "2026-12-18T01:02:46.590Z"
   },
   "BKR": {
     "date": "2027-01-25",
@@ -2344,7 +2338,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-25",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:31.264Z"
+    "updatedAt": "2026-12-18T01:02:47.400Z"
   },
   "BALL": {
     "date": "2027-02-02",
@@ -2355,7 +2349,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:31.721Z"
+    "updatedAt": "2026-12-18T01:02:47.795Z"
   },
   "BAX": {
     "date": "2027-02-11",
@@ -2364,7 +2358,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:32.869Z"
+    "updatedAt": "2026-12-18T01:02:48.704Z"
   },
   "BDX": {
     "date": "2027-02-08",
@@ -2375,7 +2369,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:33.447Z"
+    "updatedAt": "2026-12-18T01:02:49.384Z"
   },
   "BBY": {
     "date": "2027-03-02",
@@ -2384,7 +2378,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:34.367Z"
+    "updatedAt": "2026-12-18T01:02:50.305Z"
   },
   "TECH": {
     "date": "2027-02-03",
@@ -2406,7 +2400,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:35.277Z"
+    "updatedAt": "2026-12-18T01:02:51.078Z"
   },
   "BK": {
     "date": "2027-01-12",
@@ -2415,7 +2409,7 @@
     "lastFilingDate": "2026-10-15",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:36.440Z"
+    "updatedAt": "2026-12-18T01:02:52.482Z"
   },
   "BR": {
     "date": "2027-02-02",
@@ -2428,7 +2422,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:40.039Z"
+    "updatedAt": "2026-12-18T01:02:56.048Z"
   },
   "BRO": {
     "date": "2027-01-25",
@@ -2439,7 +2433,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-01-25",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:40.684Z"
+    "updatedAt": "2026-12-18T01:02:57.180Z"
   },
   "BF-B": {
     "date": "2027-03-03",
@@ -2448,7 +2442,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:41.452Z"
+    "updatedAt": "2026-12-18T01:02:57.765Z"
   },
   "BLDR": {
     "date": "2027-02-16",
@@ -2457,7 +2451,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:41.695Z"
+    "updatedAt": "2026-12-18T01:02:58.010Z"
   },
   "BG": {
     "date": "2027-02-03",
@@ -2468,7 +2462,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:41.957Z"
+    "updatedAt": "2026-12-18T01:02:58.269Z"
   },
   "BXP": {
     "date": "2027-01-26",
@@ -2481,7 +2475,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:57:42.200Z"
+    "updatedAt": "2026-12-18T01:02:58.518Z"
   },
   "CHRW": {
     "date": "2027-01-27",
@@ -2492,7 +2486,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:43.247Z"
+    "updatedAt": "2026-12-18T01:02:59.740Z"
   },
   "CPT": {
     "date": "2027-02-04",
@@ -2503,7 +2497,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:43.816Z"
+    "updatedAt": "2026-12-18T01:03:00.312Z"
   },
   "CPB": {
     "date": "2027-03-10",
@@ -2512,7 +2506,7 @@
     "lastFilingDate": "2026-12-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:44.763Z"
+    "updatedAt": "2026-12-18T01:03:01.095Z"
   },
   "CAH": {
     "date": "2027-02-04",
@@ -2523,7 +2517,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:46.162Z"
+    "updatedAt": "2026-12-18T01:03:02.263Z"
   },
   "CARR": {
     "date": "2027-02-04",
@@ -2534,7 +2528,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:47.387Z"
+    "updatedAt": "2026-12-18T01:03:03.316Z"
   },
   "CVNA": {
     "date": "2027-02-17",
@@ -2543,7 +2537,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:47.742Z"
+    "updatedAt": "2026-12-18T01:03:03.570Z"
   },
   "CASY": {
     "date": "2027-03-08",
@@ -2552,7 +2546,7 @@
     "lastFilingDate": "2026-12-08",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:48.439Z"
+    "updatedAt": "2026-12-18T01:03:04.179Z"
   },
   "CBOE": {
     "date": "2027-02-05",
@@ -2563,7 +2557,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-02-05",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:49.759Z"
+    "updatedAt": "2026-12-18T01:03:05.435Z"
   },
   "CBRE": {
     "date": "2027-02-11",
@@ -2572,7 +2566,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:51.163Z"
+    "updatedAt": "2026-12-18T01:03:06.541Z"
   },
   "CDW": {
     "date": "2027-02-03",
@@ -2583,7 +2577,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:51.572Z"
+    "updatedAt": "2026-12-18T01:03:06.786Z"
   },
   "COR": {
     "date": "2027-02-03",
@@ -2594,7 +2588,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:52.247Z"
+    "updatedAt": "2026-12-18T01:03:07.349Z"
   },
   "CNC": {
     "date": "2027-02-05",
@@ -2605,7 +2599,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-05",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:52.844Z"
+    "updatedAt": "2026-12-18T01:03:07.777Z"
   },
   "CNP": {
     "date": "2027-02-18",
@@ -2614,7 +2608,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:53.861Z"
+    "updatedAt": "2026-12-18T01:03:08.587Z"
   },
   "CF": {
     "date": "2027-02-17",
@@ -2623,7 +2617,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:54.625Z"
+    "updatedAt": "2026-12-18T01:03:09.673Z"
   },
   "CRL": {
     "date": "2027-02-17",
@@ -2632,7 +2626,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:55.380Z"
+    "updatedAt": "2026-12-18T01:03:10.532Z"
   },
   "CHTR": {
     "date": "2027-01-29",
@@ -2643,7 +2637,7 @@
     "lastFilingDate": "2026-11-06",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:56.907Z"
+    "updatedAt": "2026-12-18T01:03:12.026Z"
   },
   "CHD": {
     "date": "2027-01-29",
@@ -2654,7 +2648,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:57:58.527Z"
+    "updatedAt": "2026-12-18T01:03:13.493Z"
   },
   "CIEN": {
     "date": "2027-03-04",
@@ -2663,7 +2657,7 @@
     "lastFilingDate": "2026-12-10",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:59.125Z"
+    "updatedAt": "2026-12-18T01:03:13.922Z"
   },
   "CINF": {
     "date": "2027-02-08",
@@ -2674,18 +2668,16 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:00.580Z"
+    "updatedAt": "2026-12-18T01:03:15.250Z"
   },
   "CTAS": {
-    "date": "2026-12-17",
-    "source": "sec_8k_yoy_estimate+alpha_vantage_calendar",
-    "confirmed": true,
-    "officialConfirmed": false,
-    "confidence": "multi_source_agreed",
-    "lastFilingDate": "2026-09-23",
-    "auxiliaryDate": "2026-12-17",
-    "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:01.680Z"
+    "date": "2027-03-24",
+    "source": "sec_8k_yoy_estimate",
+    "confirmed": false,
+    "lastFilingDate": "2026-12-17",
+    "needsReview": true,
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:03:16.013Z"
   },
   "CFG": {
     "date": "2027-01-20",
@@ -2696,7 +2688,7 @@
     "lastFilingDate": "2026-10-16",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:02.601Z"
+    "updatedAt": "2026-12-18T01:03:17.077Z"
   },
   "CLX": {
     "date": "2027-02-02",
@@ -2707,7 +2699,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:03.749Z"
+    "updatedAt": "2026-12-18T01:03:18.114Z"
   },
   "CMS": {
     "date": "2027-02-04",
@@ -2718,7 +2710,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:05.386Z"
+    "updatedAt": "2026-12-18T01:03:19.654Z"
   },
   "CTSH": {
     "date": "2027-02-03",
@@ -2729,7 +2721,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:06.416Z"
+    "updatedAt": "2026-12-18T01:03:20.737Z"
   },
   "COHR": {
     "date": "2027-02-03",
@@ -2740,7 +2732,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:06.819Z"
+    "updatedAt": "2026-12-18T01:03:21.131Z"
   },
   "FIX": {
     "date": "2027-02-18",
@@ -2749,7 +2741,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:09.188Z"
+    "updatedAt": "2026-12-18T01:03:23.334Z"
   },
   "CAG": {
     "date": "2027-01-06",
@@ -2762,7 +2754,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:09.658Z"
+    "updatedAt": "2026-12-18T01:03:23.973Z"
   },
   "ED": {
     "date": "2027-02-18",
@@ -2771,7 +2763,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:10.759Z"
+    "updatedAt": "2026-12-18T01:03:25.261Z"
   },
   "STZ": {
     "date": "2027-01-06",
@@ -2782,7 +2774,7 @@
     "lastFilingDate": "2026-10-06",
     "auxiliaryDate": "2027-01-06",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:11.061Z"
+    "updatedAt": "2026-12-18T01:03:25.564Z"
   },
   "CEG": {
     "date": "2027-02-24",
@@ -2795,7 +2787,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:11.768Z"
+    "updatedAt": "2026-12-18T01:03:26.181Z"
   },
   "COO": {
     "date": "2027-03-04",
@@ -2804,7 +2796,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:12.312Z"
+    "updatedAt": "2026-12-18T01:03:26.669Z"
   },
   "CPRT": {
     "date": "2027-02-18",
@@ -2813,7 +2805,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:12.800Z"
+    "updatedAt": "2026-12-18T01:03:27.190Z"
   },
   "GLW": {
     "date": "2027-01-27",
@@ -2824,7 +2816,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:13.244Z"
+    "updatedAt": "2026-12-18T01:03:27.693Z"
   },
   "CPAY": {
     "date": "2027-02-03",
@@ -2835,7 +2827,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:13.978Z"
+    "updatedAt": "2026-12-18T01:03:28.408Z"
   },
   "CTVA": {
     "date": "2027-02-02",
@@ -2846,7 +2838,7 @@
     "lastFilingDate": "2026-11-12",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:14.862Z"
+    "updatedAt": "2026-12-18T01:03:29.045Z"
   },
   "CSGP": {
     "date": "2027-02-23",
@@ -2855,7 +2847,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:15.366Z"
+    "updatedAt": "2026-12-18T01:03:29.596Z"
   },
   "CTRA": {
     "date": "2027-02-01",
@@ -2864,7 +2856,7 @@
     "lastFilingDate": "2026-02-26",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:15.891Z"
+    "updatedAt": "2026-12-18T01:03:30.223Z"
   },
   "CRH": {
     "date": "2027-02-17",
@@ -2873,7 +2865,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:17.594Z"
+    "updatedAt": "2026-12-18T01:03:31.585Z"
   },
   "CCI": {
     "date": "2027-02-03",
@@ -2884,7 +2876,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:18.623Z"
+    "updatedAt": "2026-12-18T01:03:32.646Z"
   },
   "CSX": {
     "date": "2027-01-28",
@@ -2897,7 +2889,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:19.320Z"
+    "updatedAt": "2026-12-18T01:03:33.445Z"
   },
   "CMI": {
     "date": "2027-02-04",
@@ -2908,7 +2900,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:19.570Z"
+    "updatedAt": "2026-12-18T01:03:33.689Z"
   },
   "DRI": {
     "date": "2026-12-18",
@@ -2917,11 +2909,11 @@
     "officialConfirmed": false,
     "confidence": "auxiliary_conflicts_with_sec_estimate",
     "lastFilingDate": "2026-09-24",
-    "secEstimateDate": "2026-12-17",
+    "secEstimateDate": "2027-03-18",
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:20.997Z"
+    "updatedAt": "2026-12-18T01:03:35.178Z"
   },
   "DVA": {
     "date": "2027-02-01",
@@ -2932,7 +2924,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:21.548Z"
+    "updatedAt": "2026-12-18T01:03:35.689Z"
   },
   "DECK": {
     "date": "2027-02-04",
@@ -2945,7 +2937,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:21.973Z"
+    "updatedAt": "2026-12-18T01:03:36.099Z"
   },
   "DELL": {
     "date": "2027-02-25",
@@ -2954,7 +2946,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:22.672Z"
+    "updatedAt": "2026-12-18T01:03:36.915Z"
   },
   "DVN": {
     "date": "2027-02-16",
@@ -2963,7 +2955,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:23.570Z"
+    "updatedAt": "2026-12-18T01:03:38.194Z"
   },
   "DLR": {
     "date": "2027-02-04",
@@ -2974,7 +2966,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:26.804Z"
+    "updatedAt": "2026-12-18T01:03:41.614Z"
   },
   "DG": {
     "date": "2027-03-11",
@@ -2983,7 +2975,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:27.094Z"
+    "updatedAt": "2026-12-18T01:03:41.856Z"
   },
   "DLTR": {
     "date": "2027-03-15",
@@ -2992,7 +2984,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:27.815Z"
+    "updatedAt": "2026-12-18T01:03:42.909Z"
   },
   "D": {
     "date": "2027-02-22",
@@ -3001,7 +2993,7 @@
     "lastFilingDate": "2026-10-30",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:28.669Z"
+    "updatedAt": "2026-12-18T01:03:44.054Z"
   },
   "DASH": {
     "date": "2027-02-17",
@@ -3010,7 +3002,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:29.585Z"
+    "updatedAt": "2026-12-18T01:03:45.016Z"
   },
   "DOV": {
     "date": "2027-01-28",
@@ -3021,7 +3013,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-28",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:29.884Z"
+    "updatedAt": "2026-12-18T01:03:45.304Z"
   },
   "DOW": {
     "date": "2027-02-04",
@@ -3034,7 +3026,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:58:30.131Z"
+    "updatedAt": "2026-12-18T01:03:45.561Z"
   },
   "DHI": {
     "date": "2027-01-19",
@@ -3045,7 +3037,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:30.425Z"
+    "updatedAt": "2026-12-18T01:03:45.806Z"
   },
   "DTE": {
     "date": "2027-02-26",
@@ -3054,7 +3046,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:31.393Z"
+    "updatedAt": "2026-12-18T01:03:46.793Z"
   },
   "DD": {
     "date": "2027-02-09",
@@ -3065,7 +3057,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:32.859Z"
+    "updatedAt": "2026-12-18T01:03:48.129Z"
   },
   "EBAY": {
     "date": "2027-02-17",
@@ -3074,7 +3066,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:33.737Z"
+    "updatedAt": "2026-12-18T01:03:48.955Z"
   },
   "ECL": {
     "date": "2027-02-09",
@@ -3085,7 +3077,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:36.017Z"
+    "updatedAt": "2026-12-18T01:03:51.587Z"
   },
   "EIX": {
     "date": "2027-02-17",
@@ -3094,7 +3086,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:36.912Z"
+    "updatedAt": "2026-12-18T01:03:52.696Z"
   },
   "EW": {
     "date": "2027-02-09",
@@ -3105,7 +3097,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:37.352Z"
+    "updatedAt": "2026-12-18T01:03:53.245Z"
   },
   "EME": {
     "date": "2027-02-25",
@@ -3114,7 +3106,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:38.450Z"
+    "updatedAt": "2026-12-18T01:03:54.527Z"
   },
   "ETR": {
     "date": "2027-02-11",
@@ -3123,7 +3115,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:39.267Z"
+    "updatedAt": "2026-12-18T01:03:55.440Z"
   },
   "EPAM": {
     "date": "2027-02-18",
@@ -3132,7 +3124,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:40.836Z"
+    "updatedAt": "2026-12-18T01:03:57.864Z"
   },
   "EQT": {
     "date": "2027-02-16",
@@ -3141,7 +3133,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:41.088Z"
+    "updatedAt": "2026-12-18T01:03:58.538Z"
   },
   "EFX": {
     "date": "2027-02-03",
@@ -3152,7 +3144,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:41.378Z"
+    "updatedAt": "2026-12-18T01:03:58.940Z"
   },
   "EQR": {
     "date": "2027-01-26",
@@ -3161,7 +3153,7 @@
     "lastFilingDate": "2026-07-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:42.230Z"
+    "updatedAt": "2026-12-18T01:04:00.598Z"
   },
   "ERIE": {
     "date": "2027-02-22",
@@ -3170,7 +3162,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:42.951Z"
+    "updatedAt": "2026-12-18T01:04:01.285Z"
   },
   "ESS": {
     "date": "2027-02-03",
@@ -3181,7 +3173,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:43.492Z"
+    "updatedAt": "2026-12-18T01:04:01.712Z"
   },
   "EL": {
     "date": "2027-02-04",
@@ -3192,7 +3184,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:44.103Z"
+    "updatedAt": "2026-12-18T01:04:02.163Z"
   },
   "EG": {
     "date": "2027-02-03",
@@ -3203,7 +3195,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:44.580Z"
+    "updatedAt": "2026-12-18T01:04:02.774Z"
   },
   "EVRG": {
     "date": "2027-02-18",
@@ -3212,7 +3204,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:45.453Z"
+    "updatedAt": "2026-12-18T01:04:03.344Z"
   },
   "ES": {
     "date": "2027-02-11",
@@ -3221,7 +3213,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:45.952Z"
+    "updatedAt": "2026-12-18T01:04:03.785Z"
   },
   "EXC": {
     "date": "2027-02-11",
@@ -3230,7 +3222,7 @@
     "lastFilingDate": "2026-10-30",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:46.427Z"
+    "updatedAt": "2026-12-18T01:04:04.180Z"
   },
   "EXE": {
     "date": "2027-02-16",
@@ -3239,7 +3231,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:48.018Z"
+    "updatedAt": "2026-12-18T01:04:05.654Z"
   },
   "EXPD": {
     "date": "2027-02-23",
@@ -3248,7 +3240,7 @@
     "lastFilingDate": "2026-11-18",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:49.743Z"
+    "updatedAt": "2026-12-18T01:04:06.943Z"
   },
   "EXR": {
     "date": "2027-02-18",
@@ -3257,7 +3249,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:49.986Z"
+    "updatedAt": "2026-12-18T01:04:07.316Z"
   },
   "FFIV": {
     "date": "2027-01-26",
@@ -3268,18 +3260,16 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:50.658Z"
+    "updatedAt": "2026-12-18T01:04:08.005Z"
   },
   "FDS": {
-    "date": "2026-12-17",
-    "source": "sec_8k_yoy_estimate+alpha_vantage_calendar",
-    "confirmed": true,
-    "officialConfirmed": false,
-    "confidence": "multi_source_agreed",
-    "lastFilingDate": "2026-09-30",
-    "auxiliaryDate": "2026-12-17",
-    "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:51.189Z"
+    "date": "2027-03-30",
+    "source": "sec_8k_yoy_estimate",
+    "confirmed": false,
+    "lastFilingDate": "2026-12-17",
+    "needsReview": true,
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:04:08.545Z"
   },
   "FICO": {
     "date": "2027-01-27",
@@ -3290,7 +3280,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:51.536Z"
+    "updatedAt": "2026-12-18T01:04:08.788Z"
   },
   "FAST": {
     "date": "2027-01-19",
@@ -3301,7 +3291,7 @@
     "lastFilingDate": "2026-10-14",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:51.799Z"
+    "updatedAt": "2026-12-18T01:04:09.070Z"
   },
   "FRT": {
     "date": "2027-02-11",
@@ -3310,7 +3300,7 @@
     "lastFilingDate": "2026-10-30",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:52.281Z"
+    "updatedAt": "2026-12-18T01:04:09.507Z"
   },
   "FIS": {
     "date": "2027-02-23",
@@ -3319,7 +3309,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:53.211Z"
+    "updatedAt": "2026-12-18T01:04:10.412Z"
   },
   "FITB": {
     "date": "2027-01-19",
@@ -3330,7 +3320,7 @@
     "lastFilingDate": "2026-10-19",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:54.426Z"
+    "updatedAt": "2026-12-18T01:04:11.689Z"
   },
   "FSLR": {
     "date": "2027-02-23",
@@ -3339,7 +3329,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:55.088Z"
+    "updatedAt": "2026-12-18T01:04:12.250Z"
   },
   "FE": {
     "date": "2027-02-16",
@@ -3348,7 +3338,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:56.265Z"
+    "updatedAt": "2026-12-18T01:04:13.245Z"
   },
   "FISV": {
     "date": "2027-02-09",
@@ -3359,7 +3349,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:56.735Z"
+    "updatedAt": "2026-12-18T01:04:13.729Z"
   },
   "FTV": {
     "date": "2027-02-03",
@@ -3370,7 +3360,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:57.924Z"
+    "updatedAt": "2026-12-18T01:04:15.207Z"
   },
   "BEN": {
     "date": "2027-01-29",
@@ -3381,7 +3371,7 @@
     "lastFilingDate": "2026-11-06",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:59.698Z"
+    "updatedAt": "2026-12-18T01:04:16.813Z"
   },
   "FCX": {
     "date": "2027-01-28",
@@ -3394,7 +3384,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:01.157Z"
+    "updatedAt": "2026-12-18T01:04:18.016Z"
   },
   "GRMN": {
     "date": "2027-02-17",
@@ -3403,7 +3393,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:01.399Z"
+    "updatedAt": "2026-12-18T01:04:18.363Z"
   },
   "IT": {
     "date": "2027-02-02",
@@ -3414,7 +3404,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:01.901Z"
+    "updatedAt": "2026-12-18T01:04:18.815Z"
   },
   "GEHC": {
     "date": "2027-02-03",
@@ -3425,7 +3415,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:02.957Z"
+    "updatedAt": "2026-12-18T01:04:19.678Z"
   },
   "GEV": {
     "date": "2027-01-27",
@@ -3436,7 +3426,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:03.232Z"
+    "updatedAt": "2026-12-18T01:04:19.929Z"
   },
   "GEN": {
     "date": "2027-02-04",
@@ -3447,7 +3437,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:03.885Z"
+    "updatedAt": "2026-12-18T01:04:20.330Z"
   },
   "GNRC": {
     "date": "2027-02-10",
@@ -3456,20 +3446,16 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:04.183Z"
+    "updatedAt": "2026-12-18T01:04:20.573Z"
   },
   "GIS": {
-    "date": "2026-12-17",
-    "source": "alpha_vantage_calendar",
+    "date": "2027-03-17",
+    "source": "sec_8k_yoy_estimate",
     "confirmed": false,
-    "officialConfirmed": false,
-    "confidence": "auxiliary_conflicts_with_sec_estimate",
-    "lastFilingDate": "2026-09-23",
-    "secEstimateDate": "2027-03-17",
-    "secEstimateSource": "sec_8k_yoy_estimate",
+    "lastFilingDate": "2026-12-17",
     "needsReview": true,
-    "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:05.307Z"
+    "reviewReason": "sec_estimate_without_auxiliary_confirmation",
+    "updatedAt": "2026-12-18T01:04:21.515Z"
   },
   "GPC": {
     "date": "2027-02-16",
@@ -3478,7 +3464,7 @@
     "lastFilingDate": "2026-10-20",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:07.531Z"
+    "updatedAt": "2026-12-18T01:04:23.573Z"
   },
   "GPN": {
     "date": "2027-02-17",
@@ -3487,7 +3473,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:08.236Z"
+    "updatedAt": "2026-12-18T01:04:24.547Z"
   },
   "GL": {
     "date": "2027-02-03",
@@ -3498,7 +3484,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:08.868Z"
+    "updatedAt": "2026-12-18T01:04:25.235Z"
   },
   "GDDY": {
     "date": "2027-02-23",
@@ -3507,7 +3493,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:09.375Z"
+    "updatedAt": "2026-12-18T01:04:25.738Z"
   },
   "HAL": {
     "date": "2027-01-20",
@@ -3518,7 +3504,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:10.450Z"
+    "updatedAt": "2026-12-18T01:04:26.810Z"
   },
   "HIG": {
     "date": "2027-02-04",
@@ -3531,7 +3517,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:11.290Z"
+    "updatedAt": "2026-12-18T01:04:27.752Z"
   },
   "HAS": {
     "date": "2027-02-09",
@@ -3542,7 +3528,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:11.827Z"
+    "updatedAt": "2026-12-18T01:04:28.374Z"
   },
   "HCA": {
     "date": "2027-01-26",
@@ -3553,7 +3539,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:12.236Z"
+    "updatedAt": "2026-12-18T01:04:28.824Z"
   },
   "DOC": {
     "date": "2027-02-01",
@@ -3564,7 +3550,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:12.674Z"
+    "updatedAt": "2026-12-18T01:04:29.269Z"
   },
   "HSIC": {
     "date": "2027-02-23",
@@ -3573,7 +3559,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:13.931Z"
+    "updatedAt": "2026-12-18T01:04:30.730Z"
   },
   "HSY": {
     "date": "2027-02-04",
@@ -3584,7 +3570,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:14.590Z"
+    "updatedAt": "2026-12-18T01:04:31.354Z"
   },
   "HPE": {
     "date": "2027-03-08",
@@ -3593,7 +3579,7 @@
     "lastFilingDate": "2026-11-23",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:14.830Z"
+    "updatedAt": "2026-12-18T01:04:31.599Z"
   },
   "HRL": {
     "date": "2027-02-25",
@@ -3602,7 +3588,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:16.863Z"
+    "updatedAt": "2026-12-18T01:04:33.696Z"
   },
   "HST": {
     "date": "2027-02-17",
@@ -3611,7 +3597,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:17.293Z"
+    "updatedAt": "2026-12-18T01:04:34.373Z"
   },
   "HWM": {
     "date": "2027-02-11",
@@ -3620,7 +3606,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:17.535Z"
+    "updatedAt": "2026-12-18T01:04:34.613Z"
   },
   "HPQ": {
     "date": "2027-02-23",
@@ -3629,7 +3615,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:18.419Z"
+    "updatedAt": "2026-12-18T01:04:35.523Z"
   },
   "HUBB": {
     "date": "2027-02-02",
@@ -3640,7 +3626,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:18.941Z"
+    "updatedAt": "2026-12-18T01:04:35.986Z"
   },
   "HUM": {
     "date": "2027-02-10",
@@ -3649,7 +3635,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:20.531Z"
+    "updatedAt": "2026-12-18T01:04:36.561Z"
   },
   "HBAN": {
     "date": "2027-01-28",
@@ -3662,7 +3648,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:20.986Z"
+    "updatedAt": "2026-12-18T01:04:37.028Z"
   },
   "HII": {
     "date": "2027-02-04",
@@ -3673,7 +3659,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:21.287Z"
+    "updatedAt": "2026-12-18T01:04:37.365Z"
   },
   "IEX": {
     "date": "2027-02-03",
@@ -3684,7 +3670,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:21.991Z"
+    "updatedAt": "2026-12-18T01:04:38.128Z"
   },
   "ITW": {
     "date": "2027-02-02",
@@ -3695,7 +3681,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:22.859Z"
+    "updatedAt": "2026-12-18T01:04:38.801Z"
   },
   "INCY": {
     "date": "2027-02-09",
@@ -3706,7 +3692,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:23.429Z"
+    "updatedAt": "2026-12-18T01:04:39.194Z"
   },
   "IR": {
     "date": "2027-02-11",
@@ -3715,7 +3701,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:23.849Z"
+    "updatedAt": "2026-12-18T01:04:39.730Z"
   },
   "PODD": {
     "date": "2027-02-17",
@@ -3724,7 +3710,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:25.071Z"
+    "updatedAt": "2026-12-18T01:04:40.930Z"
   },
   "IBKR": {
     "date": "2027-01-19",
@@ -3735,7 +3721,7 @@
     "lastFilingDate": "2026-10-15",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:25.575Z"
+    "updatedAt": "2026-12-18T01:04:41.418Z"
   },
   "IFF": {
     "date": "2027-02-10",
@@ -3744,7 +3730,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:26.747Z"
+    "updatedAt": "2026-12-18T01:04:42.158Z"
   },
   "IP": {
     "date": "2027-02-04",
@@ -3757,7 +3743,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:28.690Z"
+    "updatedAt": "2026-12-18T01:04:43.781Z"
   },
   "IVZ": {
     "date": "2027-01-26",
@@ -3768,7 +3754,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:30.447Z"
+    "updatedAt": "2026-12-18T01:04:45.340Z"
   },
   "INVH": {
     "date": "2027-02-17",
@@ -3777,7 +3763,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:31.233Z"
+    "updatedAt": "2026-12-18T01:04:46.012Z"
   },
   "IQV": {
     "date": "2027-02-04",
@@ -3788,7 +3774,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:31.707Z"
+    "updatedAt": "2026-12-18T01:04:46.473Z"
   },
   "IRM": {
     "date": "2027-02-11",
@@ -3797,7 +3783,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:32.215Z"
+    "updatedAt": "2026-12-18T01:04:46.884Z"
   },
   "JBHT": {
     "date": "2027-01-21",
@@ -3810,7 +3796,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:32.458Z"
+    "updatedAt": "2026-12-18T01:04:47.135Z"
   },
   "JBL": {
     "date": "2027-03-17",
@@ -3819,7 +3805,7 @@
     "lastFilingDate": "2026-12-16",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:32.736Z"
+    "updatedAt": "2026-12-18T01:04:47.383Z"
   },
   "JKHY": {
     "date": "2027-02-02",
@@ -3830,7 +3816,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:33.354Z"
+    "updatedAt": "2026-12-18T01:04:48.014Z"
   },
   "J": {
     "date": "2027-02-02",
@@ -3841,7 +3827,7 @@
     "lastFilingDate": "2026-11-23",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:34.069Z"
+    "updatedAt": "2026-12-18T01:04:48.465Z"
   },
   "JCI": {
     "date": "2027-02-03",
@@ -3852,7 +3838,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:35.523Z"
+    "updatedAt": "2026-12-18T01:04:49.752Z"
   },
   "KVUE": {
     "date": "2027-02-16",
@@ -3861,7 +3847,7 @@
     "lastFilingDate": "2026-10-30",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:36.343Z"
+    "updatedAt": "2026-12-18T01:04:50.730Z"
   },
   "KEY": {
     "date": "2027-01-19",
@@ -3872,7 +3858,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-19",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:37.988Z"
+    "updatedAt": "2026-12-18T01:04:52.540Z"
   },
   "KEYS": {
     "date": "2027-02-22",
@@ -3881,7 +3867,7 @@
     "lastFilingDate": "2026-11-19",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:38.243Z"
+    "updatedAt": "2026-12-18T01:04:52.788Z"
   },
   "KMB": {
     "date": "2027-01-26",
@@ -3892,7 +3878,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:38.496Z"
+    "updatedAt": "2026-12-18T01:04:53.058Z"
   },
   "KIM": {
     "date": "2027-02-05",
@@ -3905,7 +3891,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:38.744Z"
+    "updatedAt": "2026-12-18T01:04:53.321Z"
   },
   "KMI": {
     "date": "2027-01-20",
@@ -3916,7 +3902,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:39.369Z"
+    "updatedAt": "2026-12-18T01:04:53.904Z"
   },
   "KKR": {
     "date": "2027-02-04",
@@ -3927,7 +3913,7 @@
     "lastFilingDate": "2026-11-09",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:40.148Z"
+    "updatedAt": "2026-12-18T01:04:54.732Z"
   },
   "KR": {
     "date": "2027-03-04",
@@ -3936,7 +3922,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:42.715Z"
+    "updatedAt": "2026-12-18T01:04:57.106Z"
   },
   "LHX": {
     "date": "2027-02-04",
@@ -3949,7 +3935,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:43.663Z"
+    "updatedAt": "2026-12-18T01:04:57.960Z"
   },
   "LH": {
     "date": "2027-02-16",
@@ -3958,7 +3944,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:43.907Z"
+    "updatedAt": "2026-12-18T01:04:58.200Z"
   },
   "LVS": {
     "date": "2027-01-27",
@@ -3969,7 +3955,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:45.284Z"
+    "updatedAt": "2026-12-18T01:05:00.015Z"
   },
   "LDOS": {
     "date": "2027-02-16",
@@ -3978,7 +3964,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:46.053Z"
+    "updatedAt": "2026-12-18T01:05:01.326Z"
   },
   "LEN": {
     "date": "2027-03-11",
@@ -3987,7 +3973,7 @@
     "lastFilingDate": "2026-12-16",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:46.794Z"
+    "updatedAt": "2026-12-18T01:05:01.883Z"
   },
   "LII": {
     "date": "2027-01-27",
@@ -3998,7 +3984,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:47.304Z"
+    "updatedAt": "2026-12-18T01:05:02.423Z"
   },
   "LYV": {
     "date": "2027-02-18",
@@ -4007,7 +3993,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:48.847Z"
+    "updatedAt": "2026-12-18T01:05:03.623Z"
   },
   "L": {
     "date": "2027-02-08",
@@ -4018,7 +4004,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:49.352Z"
+    "updatedAt": "2026-12-18T01:05:04.115Z"
   },
   "LULU": {
     "date": "2027-03-16",
@@ -4027,7 +4013,7 @@
     "lastFilingDate": "2026-12-08",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:51.405Z"
+    "updatedAt": "2026-12-18T01:05:05.929Z"
   },
   "LITE": {
     "date": "2027-02-02",
@@ -4038,7 +4024,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:51.874Z"
+    "updatedAt": "2026-12-18T01:05:06.405Z"
   },
   "LYB": {
     "date": "2027-01-29",
@@ -4049,7 +4035,7 @@
     "lastFilingDate": "2026-10-30",
     "auxiliaryDate": "2027-01-29",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:52.508Z"
+    "updatedAt": "2026-12-18T01:05:07.106Z"
   },
   "MTB": {
     "date": "2027-01-15",
@@ -4060,7 +4046,7 @@
     "lastFilingDate": "2026-10-16",
     "auxiliaryDate": "2027-01-15",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:54.199Z"
+    "updatedAt": "2026-12-18T01:05:08.120Z"
   },
   "MRSH": {
     "date": "2027-02-04",
@@ -4073,7 +4059,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:55.287Z"
+    "updatedAt": "2026-12-18T01:05:09.104Z"
   },
   "MLM": {
     "date": "2027-02-10",
@@ -4082,7 +4068,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:59:55.824Z"
+    "updatedAt": "2026-12-18T01:05:09.539Z"
   },
   "MAS": {
     "date": "2027-02-09",
@@ -4093,7 +4079,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:56.066Z"
+    "updatedAt": "2026-12-18T01:05:09.781Z"
   },
   "MKC": {
     "date": "2027-01-28",
@@ -4106,7 +4092,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T01:59:57.107Z"
+    "updatedAt": "2026-12-18T01:05:10.610Z"
   },
   "MCK": {
     "date": "2027-02-03",
@@ -4117,7 +4103,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:59:58.597Z"
+    "updatedAt": "2026-12-18T01:05:11.984Z"
   },
   "MET": {
     "date": "2027-02-03",
@@ -4128,7 +4114,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:01.196Z"
+    "updatedAt": "2026-12-18T01:05:14.149Z"
   },
   "MTD": {
     "date": "2027-02-04",
@@ -4139,7 +4125,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:01.623Z"
+    "updatedAt": "2026-12-18T01:05:14.570Z"
   },
   "MGM": {
     "date": "2027-02-04",
@@ -4150,7 +4136,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:02.265Z"
+    "updatedAt": "2026-12-18T01:05:14.992Z"
   },
   "MCHP": {
     "date": "2027-02-04",
@@ -4161,7 +4147,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:02.508Z"
+    "updatedAt": "2026-12-18T01:05:15.232Z"
   },
   "MAA": {
     "date": "2027-02-03",
@@ -4172,7 +4158,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:04.625Z"
+    "updatedAt": "2026-12-18T01:05:17.375Z"
   },
   "MRNA": {
     "date": "2027-02-12",
@@ -4181,7 +4167,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:05.321Z"
+    "updatedAt": "2026-12-18T01:05:17.766Z"
   },
   "TAP": {
     "date": "2027-02-17",
@@ -4190,7 +4176,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:05.685Z"
+    "updatedAt": "2026-12-18T01:05:18.007Z"
   },
   "MPWR": {
     "date": "2027-02-04",
@@ -4201,7 +4187,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:06.569Z"
+    "updatedAt": "2026-12-18T01:05:18.889Z"
   },
   "MCO": {
     "date": "2027-02-17",
@@ -4210,7 +4196,7 @@
     "lastFilingDate": "2026-10-21",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:07.897Z"
+    "updatedAt": "2026-12-18T01:05:20.327Z"
   },
   "MOS": {
     "date": "2027-02-23",
@@ -4219,7 +4205,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:08.850Z"
+    "updatedAt": "2026-12-18T01:05:21.376Z"
   },
   "MSI": {
     "date": "2027-02-10",
@@ -4228,7 +4214,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:09.102Z"
+    "updatedAt": "2026-12-18T01:05:21.625Z"
   },
   "MSCI": {
     "date": "2027-01-27",
@@ -4239,7 +4225,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:09.346Z"
+    "updatedAt": "2026-12-18T01:05:21.870Z"
   },
   "NDAQ": {
     "date": "2027-02-04",
@@ -4252,7 +4238,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:09.916Z"
+    "updatedAt": "2026-12-18T01:05:22.597Z"
   },
   "NTAP": {
     "date": "2027-02-25",
@@ -4261,7 +4247,7 @@
     "lastFilingDate": "2026-12-01",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:10.171Z"
+    "updatedAt": "2026-12-18T01:05:22.838Z"
   },
   "NEM": {
     "date": "2027-02-18",
@@ -4270,7 +4256,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:10.719Z"
+    "updatedAt": "2026-12-18T01:05:23.336Z"
   },
   "NWSA": {
     "date": "2027-02-04",
@@ -4281,7 +4267,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:14.581Z"
+    "updatedAt": "2026-12-18T01:05:27.231Z"
   },
   "NWS": {
     "date": "2027-02-04",
@@ -4292,7 +4278,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:17.892Z"
+    "updatedAt": "2026-12-18T01:05:30.262Z"
   },
   "NI": {
     "date": "2027-02-10",
@@ -4301,7 +4287,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:20.479Z"
+    "updatedAt": "2026-12-18T01:05:32.338Z"
   },
   "NDSN": {
     "date": "2027-02-17",
@@ -4310,7 +4296,7 @@
     "lastFilingDate": "2026-12-15",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:20.975Z"
+    "updatedAt": "2026-12-18T01:05:32.744Z"
   },
   "NSC": {
     "date": "2027-02-04",
@@ -4323,7 +4309,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:21.624Z"
+    "updatedAt": "2026-12-18T01:05:33.369Z"
   },
   "NTRS": {
     "date": "2027-01-28",
@@ -4336,7 +4322,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:22.192Z"
+    "updatedAt": "2026-12-18T01:05:33.781Z"
   },
   "NCLH": {
     "date": "2027-01-28",
@@ -4345,7 +4331,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:23.997Z"
+    "updatedAt": "2026-12-18T01:05:35.661Z"
   },
   "NRG": {
     "date": "2027-02-23",
@@ -4354,7 +4340,7 @@
     "lastFilingDate": "2026-11-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:25.165Z"
+    "updatedAt": "2026-12-18T01:05:36.968Z"
   },
   "NUE": {
     "date": "2027-01-25",
@@ -4365,7 +4351,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-01-25",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:25.921Z"
+    "updatedAt": "2026-12-18T01:05:38.851Z"
   },
   "NVR": {
     "date": "2027-01-27",
@@ -4376,7 +4362,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:26.439Z"
+    "updatedAt": "2026-12-18T01:05:39.373Z"
   },
   "ODFL": {
     "date": "2027-02-03",
@@ -4387,7 +4373,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:30.093Z"
+    "updatedAt": "2026-12-18T01:05:41.998Z"
   },
   "OMC": {
     "date": "2027-02-17",
@@ -4396,7 +4382,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:31.424Z"
+    "updatedAt": "2026-12-18T01:05:42.906Z"
   },
   "ON": {
     "date": "2027-02-08",
@@ -4407,7 +4393,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:33.055Z"
+    "updatedAt": "2026-12-18T01:05:43.808Z"
   },
   "OKE": {
     "date": "2027-02-22",
@@ -4416,7 +4402,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:33.636Z"
+    "updatedAt": "2026-12-18T01:05:44.496Z"
   },
   "OTIS": {
     "date": "2027-01-27",
@@ -4427,7 +4413,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:35.179Z"
+    "updatedAt": "2026-12-18T01:05:46.442Z"
   },
   "PCAR": {
     "date": "2027-01-26",
@@ -4438,7 +4424,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:35.833Z"
+    "updatedAt": "2026-12-18T01:05:46.984Z"
   },
   "PKG": {
     "date": "2027-01-26",
@@ -4451,7 +4437,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:00:36.101Z"
+    "updatedAt": "2026-12-18T01:05:47.225Z"
   },
   "PSKY": {
     "date": "2027-02-24",
@@ -4460,7 +4446,7 @@
     "lastFilingDate": "2026-11-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:37.324Z"
+    "updatedAt": "2026-12-18T01:05:48.545Z"
   },
   "PNR": {
     "date": "2027-02-02",
@@ -4471,7 +4457,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:39.241Z"
+    "updatedAt": "2026-12-18T01:05:50.287Z"
   },
   "PCG": {
     "date": "2027-02-11",
@@ -4480,7 +4466,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:41.134Z"
+    "updatedAt": "2026-12-18T01:05:51.766Z"
   },
   "PNW": {
     "date": "2027-02-24",
@@ -4489,7 +4475,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:44.360Z"
+    "updatedAt": "2026-12-18T01:05:54.173Z"
   },
   "PNC": {
     "date": "2027-01-15",
@@ -4500,7 +4486,7 @@
     "lastFilingDate": "2026-10-15",
     "auxiliaryDate": "2027-01-15",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:45.682Z"
+    "updatedAt": "2026-12-18T01:05:55.109Z"
   },
   "POOL": {
     "date": "2027-02-18",
@@ -4509,7 +4495,7 @@
     "lastFilingDate": "2026-10-22",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:47.880Z"
+    "updatedAt": "2026-12-18T01:05:56.706Z"
   },
   "PPG": {
     "date": "2027-01-26",
@@ -4520,7 +4506,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:48.182Z"
+    "updatedAt": "2026-12-18T01:05:57.116Z"
   },
   "PPL": {
     "date": "2027-02-19",
@@ -4529,7 +4515,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:49.037Z"
+    "updatedAt": "2026-12-18T01:05:57.846Z"
   },
   "PFG": {
     "date": "2027-02-08",
@@ -4540,7 +4526,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:50.574Z"
+    "updatedAt": "2026-12-18T01:05:59.084Z"
   },
   "PRU": {
     "date": "2027-02-02",
@@ -4551,7 +4537,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:53.002Z"
+    "updatedAt": "2026-12-18T01:06:01.145Z"
   },
   "PEG": {
     "date": "2027-02-25",
@@ -4560,7 +4546,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:53.907Z"
+    "updatedAt": "2026-12-18T01:06:02.202Z"
   },
   "PTC": {
     "date": "2027-02-03",
@@ -4571,7 +4557,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:54.322Z"
+    "updatedAt": "2026-12-18T01:06:02.774Z"
   },
   "PSA": {
     "date": "2027-02-11",
@@ -4580,7 +4566,7 @@
     "lastFilingDate": "2026-10-26",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:56.083Z"
+    "updatedAt": "2026-12-18T01:06:04.486Z"
   },
   "PHM": {
     "date": "2027-01-28",
@@ -4591,7 +4577,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-28",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:56.331Z"
+    "updatedAt": "2026-12-18T01:06:04.871Z"
   },
   "PWR": {
     "date": "2027-02-18",
@@ -4600,7 +4586,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:56.769Z"
+    "updatedAt": "2026-12-18T01:06:05.288Z"
   },
   "DGX": {
     "date": "2027-02-09",
@@ -4611,7 +4597,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:57.425Z"
+    "updatedAt": "2026-12-18T01:06:06.150Z"
   },
   "Q": {
     "date": "2027-01-15",
@@ -4620,7 +4606,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:57.677Z"
+    "updatedAt": "2026-12-18T01:06:06.453Z"
   },
   "RL": {
     "date": "2027-02-04",
@@ -4631,7 +4617,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:57.919Z"
+    "updatedAt": "2026-12-18T01:06:06.720Z"
   },
   "RJF": {
     "date": "2027-01-27",
@@ -4642,7 +4628,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:00:58.431Z"
+    "updatedAt": "2026-12-18T01:06:06.966Z"
   },
   "O": {
     "date": "2027-02-23",
@@ -4651,7 +4637,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:00:59.724Z"
+    "updatedAt": "2026-12-18T01:06:08.629Z"
   },
   "REG": {
     "date": "2027-02-04",
@@ -4662,7 +4648,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:01.148Z"
+    "updatedAt": "2026-12-18T01:06:09.941Z"
   },
   "RF": {
     "date": "2027-01-15",
@@ -4673,7 +4659,7 @@
     "lastFilingDate": "2026-10-16",
     "auxiliaryDate": "2027-01-15",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:02.137Z"
+    "updatedAt": "2026-12-18T01:06:10.749Z"
   },
   "RSG": {
     "date": "2027-02-16",
@@ -4682,7 +4668,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:02.791Z"
+    "updatedAt": "2026-12-18T01:06:11.331Z"
   },
   "RMD": {
     "date": "2027-02-04",
@@ -4695,7 +4681,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:03.032Z"
+    "updatedAt": "2026-12-18T01:06:11.581Z"
   },
   "RVTY": {
     "date": "2027-02-01",
@@ -4706,7 +4692,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:03.842Z"
+    "updatedAt": "2026-12-18T01:06:12.517Z"
   },
   "HOOD": {
     "date": "2027-02-09",
@@ -4717,7 +4703,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:04.083Z"
+    "updatedAt": "2026-12-18T01:06:12.761Z"
   },
   "ROK": {
     "date": "2027-02-04",
@@ -4728,7 +4714,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:04.361Z"
+    "updatedAt": "2026-12-18T01:06:13.001Z"
   },
   "ROL": {
     "date": "2027-02-10",
@@ -4737,7 +4723,7 @@
     "lastFilingDate": "2026-10-21",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:04.863Z"
+    "updatedAt": "2026-12-18T01:06:13.441Z"
   },
   "ROP": {
     "date": "2027-01-26",
@@ -4748,7 +4734,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:05.105Z"
+    "updatedAt": "2026-12-18T01:06:13.709Z"
   },
   "ROST": {
     "date": "2027-03-02",
@@ -4757,7 +4743,7 @@
     "lastFilingDate": "2026-11-19",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:05.348Z"
+    "updatedAt": "2026-12-18T01:06:13.955Z"
   },
   "RCL": {
     "date": "2027-02-04",
@@ -4770,7 +4756,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:05.594Z"
+    "updatedAt": "2026-12-18T01:06:14.336Z"
   },
   "SNDK": {
     "date": "2027-02-04",
@@ -4783,7 +4769,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:07.494Z"
+    "updatedAt": "2026-12-18T01:06:16.296Z"
   },
   "SBAC": {
     "date": "2027-02-25",
@@ -4792,7 +4778,7 @@
     "lastFilingDate": "2026-11-02",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:08.537Z"
+    "updatedAt": "2026-12-18T01:06:17.425Z"
   },
   "STX": {
     "date": "2027-01-26",
@@ -4803,7 +4789,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:09.224Z"
+    "updatedAt": "2026-12-18T01:06:18.160Z"
   },
   "SRE": {
     "date": "2027-02-25",
@@ -4812,7 +4798,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:09.843Z"
+    "updatedAt": "2026-12-18T01:06:18.991Z"
   },
   "SWKS": {
     "date": "2027-02-02",
@@ -4823,7 +4809,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:11.874Z"
+    "updatedAt": "2026-12-18T01:06:20.850Z"
   },
   "SJM": {
     "date": "2027-02-25",
@@ -4832,7 +4818,7 @@
     "lastFilingDate": "2026-11-24",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:12.230Z"
+    "updatedAt": "2026-12-18T01:06:21.161Z"
   },
   "SW": {
     "date": "2027-02-10",
@@ -4841,7 +4827,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:12.479Z"
+    "updatedAt": "2026-12-18T01:06:21.426Z"
   },
   "SNA": {
     "date": "2027-02-04",
@@ -4852,7 +4838,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:12.851Z"
+    "updatedAt": "2026-12-18T01:06:21.710Z"
   },
   "SOLV": {
     "date": "2027-02-25",
@@ -4861,7 +4847,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:13.473Z"
+    "updatedAt": "2026-12-18T01:06:22.250Z"
   },
   "SWK": {
     "date": "2027-02-03",
@@ -4872,7 +4858,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:15.698Z"
+    "updatedAt": "2026-12-18T01:06:24.357Z"
   },
   "STT": {
     "date": "2027-01-15",
@@ -4883,7 +4869,7 @@
     "lastFilingDate": "2026-10-14",
     "auxiliaryDate": "2027-01-15",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:16.245Z"
+    "updatedAt": "2026-12-18T01:06:24.880Z"
   },
   "STLD": {
     "date": "2027-01-25",
@@ -4896,7 +4882,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:16.769Z"
+    "updatedAt": "2026-12-18T01:06:25.556Z"
   },
   "SYF": {
     "date": "2027-01-26",
@@ -4907,7 +4893,7 @@
     "lastFilingDate": "2026-10-20",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:19.257Z"
+    "updatedAt": "2026-12-18T01:06:27.821Z"
   },
   "SYY": {
     "date": "2027-01-26",
@@ -4918,7 +4904,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:21.093Z"
+    "updatedAt": "2026-12-18T01:06:28.816Z"
   },
   "TROW": {
     "date": "2027-02-03",
@@ -4929,7 +4915,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:22.365Z"
+    "updatedAt": "2026-12-18T01:06:30.019Z"
   },
   "TPR": {
     "date": "2027-02-04",
@@ -4940,7 +4926,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:23.157Z"
+    "updatedAt": "2026-12-18T01:06:30.677Z"
   },
   "TRGP": {
     "date": "2027-02-18",
@@ -4949,7 +4935,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:23.904Z"
+    "updatedAt": "2026-12-18T01:06:31.436Z"
   },
   "TEL": {
     "date": "2027-01-20",
@@ -4960,7 +4946,7 @@
     "lastFilingDate": "2026-10-28",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:24.386Z"
+    "updatedAt": "2026-12-18T01:06:31.986Z"
   },
   "TDY": {
     "date": "2027-01-20",
@@ -4971,7 +4957,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:25.000Z"
+    "updatedAt": "2026-12-18T01:06:32.694Z"
   },
   "TER": {
     "date": "2027-02-01",
@@ -4984,7 +4970,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:25.285Z"
+    "updatedAt": "2026-12-18T01:06:32.952Z"
   },
   "TPL": {
     "date": "2027-02-17",
@@ -4993,7 +4979,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:27.311Z"
+    "updatedAt": "2026-12-18T01:06:34.743Z"
   },
   "TXT": {
     "date": "2027-01-27",
@@ -5004,7 +4990,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:28.806Z"
+    "updatedAt": "2026-12-18T01:06:35.754Z"
   },
   "TKO": {
     "date": "2027-02-24",
@@ -5013,7 +4999,7 @@
     "lastFilingDate": "2026-11-04",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:30.586Z"
+    "updatedAt": "2026-12-18T01:06:37.495Z"
   },
   "TTD": {
     "date": "2027-02-25",
@@ -5026,7 +5012,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:31.007Z"
+    "updatedAt": "2026-12-18T01:06:38.044Z"
   },
   "TSCO": {
     "date": "2027-02-04",
@@ -5039,7 +5025,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:31.656Z"
+    "updatedAt": "2026-12-18T01:06:38.513Z"
   },
   "TT": {
     "date": "2027-02-04",
@@ -5052,7 +5038,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:32.130Z"
+    "updatedAt": "2026-12-18T01:06:38.990Z"
   },
   "TDG": {
     "date": "2027-02-02",
@@ -5063,7 +5049,7 @@
     "lastFilingDate": "2026-11-10",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:32.564Z"
+    "updatedAt": "2026-12-18T01:06:39.576Z"
   },
   "TRV": {
     "date": "2027-01-21",
@@ -5076,7 +5062,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:33.060Z"
+    "updatedAt": "2026-12-18T01:06:40.136Z"
   },
   "TRMB": {
     "date": "2027-02-09",
@@ -5087,7 +5073,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:34.159Z"
+    "updatedAt": "2026-12-18T01:06:40.824Z"
   },
   "TFC": {
     "date": "2027-01-20",
@@ -5098,7 +5084,7 @@
     "lastFilingDate": "2026-10-16",
     "auxiliaryDate": "2027-01-20",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:34.740Z"
+    "updatedAt": "2026-12-18T01:06:41.276Z"
   },
   "TYL": {
     "date": "2027-02-10",
@@ -5107,7 +5093,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:35.248Z"
+    "updatedAt": "2026-12-18T01:06:41.717Z"
   },
   "TSN": {
     "date": "2027-02-01",
@@ -5118,7 +5104,7 @@
     "lastFilingDate": "2026-11-16",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:35.593Z"
+    "updatedAt": "2026-12-18T01:06:41.959Z"
   },
   "UDR": {
     "date": "2027-02-08",
@@ -5129,7 +5115,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:37.065Z"
+    "updatedAt": "2026-12-18T01:06:43.128Z"
   },
   "ULTA": {
     "date": "2027-03-11",
@@ -5138,7 +5124,7 @@
     "lastFilingDate": "2026-12-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:37.326Z"
+    "updatedAt": "2026-12-18T01:06:43.389Z"
   },
   "URI": {
     "date": "2027-01-27",
@@ -5149,7 +5135,7 @@
     "lastFilingDate": "2026-10-21",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:39.616Z"
+    "updatedAt": "2026-12-18T01:06:45.423Z"
   },
   "UHS": {
     "date": "2027-01-26",
@@ -5158,7 +5144,7 @@
     "lastFilingDate": "2026-10-27",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:40.926Z"
+    "updatedAt": "2026-12-18T01:06:46.639Z"
   },
   "VTR": {
     "date": "2027-02-04",
@@ -5169,7 +5155,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:42.085Z"
+    "updatedAt": "2026-12-18T01:06:47.839Z"
   },
   "VLTO": {
     "date": "2027-02-02",
@@ -5180,7 +5166,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:42.334Z"
+    "updatedAt": "2026-12-18T01:06:48.081Z"
   },
   "VRSN": {
     "date": "2027-02-04",
@@ -5191,7 +5177,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:42.577Z"
+    "updatedAt": "2026-12-18T01:06:48.361Z"
   },
   "VRSK": {
     "date": "2027-02-17",
@@ -5200,7 +5186,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:42.831Z"
+    "updatedAt": "2026-12-18T01:06:48.628Z"
   },
   "VRT": {
     "date": "2027-02-10",
@@ -5209,7 +5195,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:44.438Z"
+    "updatedAt": "2026-12-18T01:06:50.396Z"
   },
   "VTRS": {
     "date": "2027-02-25",
@@ -5218,7 +5204,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:45.544Z"
+    "updatedAt": "2026-12-18T01:06:51.378Z"
   },
   "VICI": {
     "date": "2027-02-24",
@@ -5227,7 +5213,7 @@
     "lastFilingDate": "2026-10-28",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:46.256Z"
+    "updatedAt": "2026-12-18T01:06:51.975Z"
   },
   "VST": {
     "date": "2027-02-25",
@@ -5236,7 +5222,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:47.926Z"
+    "updatedAt": "2026-12-18T01:06:53.113Z"
   },
   "VMC": {
     "date": "2027-02-16",
@@ -5245,7 +5231,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:48.464Z"
+    "updatedAt": "2026-12-18T01:06:53.544Z"
   },
   "WRB": {
     "date": "2027-01-25",
@@ -5256,7 +5242,7 @@
     "lastFilingDate": "2026-10-19",
     "auxiliaryDate": "2027-01-25",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:48.736Z"
+    "updatedAt": "2026-12-18T01:06:53.786Z"
   },
   "GWW": {
     "date": "2027-02-02",
@@ -5267,7 +5253,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:49.263Z"
+    "updatedAt": "2026-12-18T01:06:54.481Z"
   },
   "WAB": {
     "date": "2027-02-10",
@@ -5276,7 +5262,7 @@
     "lastFilingDate": "2026-10-21",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:49.774Z"
+    "updatedAt": "2026-12-18T01:06:54.912Z"
   },
   "WBD": {
     "date": "2027-02-04",
@@ -5285,7 +5271,7 @@
     "lastFilingDate": "2026-08-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:51.390Z"
+    "updatedAt": "2026-12-18T01:06:56.049Z"
   },
   "WM": {
     "date": "2027-01-27",
@@ -5296,7 +5282,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-01-27",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:51.634Z"
+    "updatedAt": "2026-12-18T01:06:56.296Z"
   },
   "WAT": {
     "date": "2027-02-08",
@@ -5307,7 +5293,7 @@
     "lastFilingDate": "2026-11-03",
     "auxiliaryDate": "2027-02-08",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:51.885Z"
+    "updatedAt": "2026-12-18T01:06:56.626Z"
   },
   "WEC": {
     "date": "2027-02-04",
@@ -5318,7 +5304,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:53.114Z"
+    "updatedAt": "2026-12-18T01:06:57.523Z"
   },
   "WELL": {
     "date": "2027-02-09",
@@ -5329,7 +5315,7 @@
     "lastFilingDate": "2026-10-26",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:54.419Z"
+    "updatedAt": "2026-12-18T01:06:59.425Z"
   },
   "WST": {
     "date": "2027-02-11",
@@ -5338,7 +5324,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:55.314Z"
+    "updatedAt": "2026-12-18T01:07:00.770Z"
   },
   "WDC": {
     "date": "2027-02-04",
@@ -5351,7 +5337,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:55.558Z"
+    "updatedAt": "2026-12-18T01:07:01.051Z"
   },
   "WY": {
     "date": "2027-02-04",
@@ -5364,7 +5350,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:01:56.486Z"
+    "updatedAt": "2026-12-18T01:07:02.576Z"
   },
   "WSM": {
     "date": "2027-03-17",
@@ -5373,7 +5359,7 @@
     "lastFilingDate": "2026-11-19",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:57.018Z"
+    "updatedAt": "2026-12-18T01:07:03.120Z"
   },
   "WMB": {
     "date": "2027-02-09",
@@ -5384,7 +5370,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:57.517Z"
+    "updatedAt": "2026-12-18T01:07:03.567Z"
   },
   "WTW": {
     "date": "2027-02-02",
@@ -5395,7 +5381,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:58.173Z"
+    "updatedAt": "2026-12-18T01:07:04.404Z"
   },
   "WYNN": {
     "date": "2027-02-11",
@@ -5404,7 +5390,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:01:59.497Z"
+    "updatedAt": "2026-12-18T01:07:05.724Z"
   },
   "XYL": {
     "date": "2027-02-09",
@@ -5415,7 +5401,7 @@
     "lastFilingDate": "2026-10-27",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:01.857Z"
+    "updatedAt": "2026-12-18T01:07:10.537Z"
   },
   "ZBRA": {
     "date": "2027-02-11",
@@ -5424,7 +5410,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:02.621Z"
+    "updatedAt": "2026-12-18T01:07:12.242Z"
   },
   "ZBH": {
     "date": "2027-02-09",
@@ -5435,7 +5421,7 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:03.038Z"
+    "updatedAt": "2026-12-18T01:07:13.213Z"
   },
   "BRK-A": {
     "date": "2027-03-01",
@@ -5444,7 +5430,7 @@
     "lastFilingDate": "2026-11-09",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:08.389Z"
+    "updatedAt": "2026-12-18T01:07:20.549Z"
   },
   "CSCO": {
     "date": "2027-02-10",
@@ -5453,7 +5439,7 @@
     "lastFilingDate": "2026-11-12",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:01.993Z"
+    "updatedAt": "2026-12-18T01:03:16.451Z"
   },
   "AMAT": {
     "date": "2027-02-11",
@@ -5462,7 +5448,7 @@
     "lastFilingDate": "2026-11-12",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:57:21.497Z"
+    "updatedAt": "2026-12-18T01:02:36.240Z"
   },
   "NET": {
     "date": "2027-02-09",
@@ -5473,7 +5459,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:11.819Z"
+    "updatedAt": "2026-12-18T01:07:26.523Z"
   },
   "TEAM": {
     "date": "2027-02-04",
@@ -5484,7 +5470,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:13.810Z"
+    "updatedAt": "2026-12-18T01:07:31.514Z"
   },
   "SHOP": {
     "date": "2027-02-10",
@@ -5493,7 +5479,7 @@
     "lastFilingDate": "2026-11-03",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:13.305Z"
+    "updatedAt": "2026-12-18T01:07:30.997Z"
   },
   "LYFT": {
     "date": "2027-02-09",
@@ -5504,7 +5490,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-09",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:10.107Z"
+    "updatedAt": "2026-12-18T01:07:22.887Z"
   },
   "PINS": {
     "date": "2027-02-11",
@@ -5513,7 +5499,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:12.355Z"
+    "updatedAt": "2026-12-18T01:07:27.213Z"
   },
   "RBLX": {
     "date": "2027-02-04",
@@ -5524,7 +5510,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:12.596Z"
+    "updatedAt": "2026-12-18T01:07:27.506Z"
   },
   "ROKU": {
     "date": "2027-02-18",
@@ -5537,7 +5523,7 @@
     "secEstimateSource": "sec_8k_yoy_estimate",
     "needsReview": true,
     "reviewReason": "sec_estimate_differs_from_auxiliary_calendar",
-    "updatedAt": "2026-12-17T02:02:12.895Z"
+    "updatedAt": "2026-12-18T01:07:28.118Z"
   },
   "U": {
     "date": "2027-02-10",
@@ -5546,7 +5532,7 @@
     "lastFilingDate": "2026-11-05",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:14.386Z"
+    "updatedAt": "2026-12-18T01:07:31.997Z"
   },
   "TWLO": {
     "date": "2027-02-11",
@@ -5555,7 +5541,7 @@
     "lastFilingDate": "2026-10-29",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T02:02:14.109Z"
+    "updatedAt": "2026-12-18T01:07:31.756Z"
   },
   "ILMN": {
     "date": "2027-02-04",
@@ -5566,7 +5552,7 @@
     "lastFilingDate": "2026-10-29",
     "auxiliaryDate": "2027-02-04",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:09.826Z"
+    "updatedAt": "2026-12-18T01:07:22.645Z"
   },
   "TTWO": {
     "date": "2027-02-02",
@@ -5577,7 +5563,7 @@
     "lastFilingDate": "2026-11-09",
     "auxiliaryDate": "2027-02-02",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:22.917Z"
+    "updatedAt": "2026-12-18T01:06:30.421Z"
   },
   "AAL": {
     "date": "2027-01-26",
@@ -5588,7 +5574,7 @@
     "lastFilingDate": "2026-10-22",
     "auxiliaryDate": "2027-01-26",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:02:09.314Z"
+    "updatedAt": "2026-12-18T01:07:22.131Z"
   },
   "SATS": {
     "date": "2027-02-05",
@@ -5597,7 +5583,7 @@
     "lastFilingDate": "2026-11-06",
     "needsReview": true,
     "reviewReason": "sec_estimate_without_auxiliary_confirmation",
-    "updatedAt": "2026-12-17T01:58:35.598Z"
+    "updatedAt": "2026-12-18T01:03:50.975Z"
   },
   "FOXA": {
     "date": "2027-02-03",
@@ -5608,7 +5594,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:58.646Z"
+    "updatedAt": "2026-12-18T01:04:15.822Z"
   },
   "FOX": {
     "date": "2027-02-03",
@@ -5619,7 +5605,7 @@
     "lastFilingDate": "2026-11-02",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T01:58:59.234Z"
+    "updatedAt": "2026-12-18T01:04:16.415Z"
   },
   "SPG": {
     "date": "2027-02-01",
@@ -5630,7 +5616,7 @@
     "lastFilingDate": "2026-11-05",
     "auxiliaryDate": "2027-02-01",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:11.223Z"
+    "updatedAt": "2026-12-18T01:06:20.314Z"
   },
   "STE": {
     "date": "2027-02-03",
@@ -5641,6 +5627,6 @@
     "lastFilingDate": "2026-11-04",
     "auxiliaryDate": "2027-02-03",
     "needsReview": false,
-    "updatedAt": "2026-12-17T02:01:17.937Z"
+    "updatedAt": "2026-12-18T01:06:26.361Z"
   }
 }
