@@ -1,12 +1,12 @@
 # Macropulse-events factcheck report
 
-Generated: 2026-12-19T01:22:24.904Z
+Generated: 2026-12-19T04:26:05.211Z
 
 Compares events.json against authoritative issuer pages.
 
 ## BOJ 2026
 
-Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-19T01:22:17.957Z)
+Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-19T04:26:00.519Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -23,7 +23,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## FOMC 2026
 
-Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-19T01:22:18.045Z)
+Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-19T04:26:00.606Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -40,35 +40,26 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## ECB 2026
 
-Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html + https://www.ecb.europa.eu/press/tvservices/webcast/html/index.en.html (fresh at 2026-12-19T01:22:18.904Z)
+Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html + https://www.ecb.europa.eu/press/tvservices/webcast/html/index.en.html (fresh at 2026-12-19T04:26:02.288Z)
 
-OK: 4, Mismatch: 0, Missing: 4, Phantom: 0
-
-### Missing (no entry in events.json for this meeting)
-
-- ecb_202602: official "ECB monetary policy press conference (2026-02-05)" Day 2 = 2026-02-05
-- ecb_202603: official "ECB monetary policy press conference (2026-03-19)" Day 2 = 2026-03-19
-- ecb_202606: official "ECB monetary policy press conference (2026-06-11)" Day 2 = 2026-06-11
-- ecb_202607: official "ECB monetary policy press conference (2026-07-23)" Day 2 = 2026-07-23
+OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ### OK
 
+- ecb_202602: 2026-02-05 matches Day 2 2026-02-05
+- ecb_202603: 2026-03-19 matches Day 2 2026-03-19
 - ecb_202604: 2026-04-30 matches Day 2 2026-04-30
+- ecb_202606: 2026-06-11 matches Day 2 2026-06-11
+- ecb_202607: 2026-07-23 matches Day 2 2026-07-23
 - ecb_202609: 2026-09-10 matches Day 2 2026-09-10
 - ecb_202610: 2026-10-29 matches Day 2 2026-10-29
 - ecb_202612: 2026-12-17 matches Day 2 2026-12-17
 
 ## BLS/BEA/Census/Federal Reserve/CAO/Customs/eStat/Tankan/Michigan/NBS 2026
 
-Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-19T01:22:24.902Z)
+Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-19T04:26:05.208Z)
 
-OK: 143, Mismatch: 1, Missing: 0, Phantom: 0
-
-### Mismatch (events.json date differs from official Day 2)
-
-| id | events.json | official Day 1 | official Day 2 | label | note |
-|---|---|---|---|---|---|
-| jp_machord_202604 | 2026-04-15 | null | 2026-04-14 | jp_machord_202604 | CAO Machinery Orders (機械受注) schedule says 2026-04-14 |
+OK: 143, Mismatch: 0, Missing: 0, Phantom: 0
 
 ### OK
 

@@ -106,7 +106,7 @@ async function fetchScheduleHtml({ cacheDir = DEFAULT_CACHE_DIR, useCache = true
 // We extract dates of the form 令和N年M月D日 or M月D日 under each indicator section.
 function parseReiwaDate(text, defaultYear) {
   // "令和8年5月21日" → 2026-05-21
-  const reiwaFull = text.match(/令和(\d+)年(\d+)月(\d+)日/);
+  const reiwaFull = text.match(/令和\s*(\d+)年\s*(\d+)月\s*(\d+)日/);
   if (reiwaFull) {
     const reiwaYear = parseInt(reiwaFull[1], 10);
     const year = 2018 + reiwaYear; // 令和1 = 2019, 令和8 = 2026
@@ -115,7 +115,7 @@ function parseReiwaDate(text, defaultYear) {
     return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
   }
   // "5月21日" → use defaultYear
-  const shortDate = text.match(/(\d+)月(\d+)日/);
+  const shortDate = text.match(/(\d+)月\s*(\d+)日/);
   if (shortDate && defaultYear) {
     const month = parseInt(shortDate[1], 10);
     const day = parseInt(shortDate[2], 10);
@@ -146,6 +146,7 @@ function parseScheduleEntries(html, year) {
   // Split on <tr> blocks
   const rowRe = /<tr>([\s\S]*?)<\/tr>/gi;
   let rowMatch;
+  let scheduleYear = null;
   while ((rowMatch = rowRe.exec(tbody))) {
     const row = rowMatch[1];
     // Extract all <td> cells
@@ -158,7 +159,9 @@ function parseScheduleEntries(html, year) {
     // Column 2 (index 2) = 機械受注
     if (cells.length < 3) continue;
     const machordCell = cells[2];
-    const dateStr = parseReiwaDate(machordCell, year);
+    const explicitYear = machordCell.match(/令和\s*(\d+)年/);
+    if (explicitYear) scheduleYear = 2018 + Number(explicitYear[1]);
+    const dateStr = parseReiwaDate(machordCell, scheduleYear);
     if (!dateStr) continue;
     if (!dateStr.startsWith(`${year}-`)) continue;
     entries.push({ date: dateStr, prefix: 'jp_machord', label: 'CAO Machinery Orders (機械受注)' });
