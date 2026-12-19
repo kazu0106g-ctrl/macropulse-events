@@ -1,12 +1,12 @@
 # Macropulse-events factcheck report
 
-Generated: 2026-12-19T04:26:05.211Z
+Generated: 2026-12-19T04:26:47.776Z
 
 Compares events.json against authoritative issuer pages.
 
 ## BOJ 2026
 
-Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-19T04:26:00.519Z)
+Source: https://www.boj.or.jp/mopo/mpmsche_minu/index.htm (fresh at 2026-12-19T04:26:41.408Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -23,7 +23,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## FOMC 2026
 
-Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-19T04:26:00.606Z)
+Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (fresh at 2026-12-19T04:26:41.628Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -40,7 +40,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## ECB 2026
 
-Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html + https://www.ecb.europa.eu/press/tvservices/webcast/html/index.en.html (fresh at 2026-12-19T04:26:02.288Z)
+Source: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html + https://www.ecb.europa.eu/press/tvservices/webcast/html/index.en.html (fresh at 2026-12-19T04:26:42.626Z)
 
 OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
@@ -57,7 +57,7 @@ OK: 8, Mismatch: 0, Missing: 0, Phantom: 0
 
 ## BLS/BEA/Census/Federal Reserve/CAO/Customs/eStat/Tankan/Michigan/NBS 2026
 
-Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-19T04:26:05.208Z)
+Source: https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html (fresh at 2026-12-19T04:26:47.775Z)
 
 OK: 143, Mismatch: 0, Missing: 0, Phantom: 0
 
